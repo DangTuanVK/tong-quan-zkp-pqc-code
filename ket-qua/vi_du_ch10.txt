@@ -1,0 +1,106 @@
+== A. Chọn có thứ tự và xáo trộn thu nhỏ: n=8, tau=2, B=5
+ung vien [7, 3, 3, 5, 0] bit chon [0, 1, 1, 0, 0] do du e [0, 3, 4, 0, 0] byte nhan J [3, 3]
+O [(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 0, 0), (5, 0, 0)]
+W [(6, 0, 1), (3, -1, 2), (7, -1, 3), (3, 1, 4)]
+D [(3, 0, 0), (3, -1, 2)]
+F [(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 1, 4), (4, 0, 0), (5, 0, 0), (6, 0, 1), (7, -1, 3)]
+c = [0, 0, 0, 1, 0, 0, 0, -1]  O+W == D+F: True 10
+gian lan: ve trai - ve phai Counter({(3, -1, 2): 1}) | ve phai - ve trai Counter({(3, 0, 0): 1})
+
+== B. UseHint theo khối và kiểm khoảng hai chi (ML-DSA-44)
+gamma2 95232 m 44 Lam*H+T = 95231 gamma2-1 = 95231
+r=285600 j=3 (cong thuc affine 3) t=95135 H=471 L=464 h=0 -> w=1
+r=285600 j=3 (cong thuc affine 3) t=95135 H=471 L=464 h=1 -> w=2
+r=285800 j=4 (cong thuc affine 4) t=103 H=0 L=103 h=0 -> w=2
+r=285800 j=4 (cong thuc affine 4) t=103 H=0 L=103 h=1 -> w=1
+Z 130993 2Z 261986 561*466+560 = 261986
+44 so truy van tra bang 7460
+65 so truy van tra bang 10296
+87 so truy van tra bang 13902
+
+== C. Xác suất thiếu ứng viên
+SampleInBall 44 {72: -57.6, 80: -77.1, 100: -128.3, 128: -202.9, 148: -257.1, 178: -339.1, 213: -435.1, 264: -575.3} ky vong so ung vien 42.2
+SampleInBall 65 {72: -23.3, 80: -37.6, 100: -78.0, 128: -140.3, 148: -186.5, 178: -257.3, 213: -340.9, 264: -463.6} ky vong so ung vien 54.3
+SampleInBall 87 {72: -3.4, 80: -10.8, 100: -38.5, 128: -87.7, 148: -126.1, 178: -186.1, 213: -258.1, 264: -364.6} ky vong so ung vien 68.2
+ExpandA mot da thuc {256: -2.2, 260: -17.2, 280: -132.4, 298: -256.9} byte 298 ung vien 894
+
+== D. Phân rã nhân chứng của PR49 (bit)
+tong 162264
+bam: 78400 bit = 48.3%
+SampleInBall: 2829 bit = 1.7%
+hint: 2343 bit = 1.4%
+khoang va bien: 39936 bit = 24.6%
+phuong trinh va dem: 38756 bit = 23.9%
+bit bang chung moi bit nhan chung 1.4575260070009368
+
+== E. Đổi đơn vị và tỉ số
+GH native ROM 161.0 KiB = 164.9 KB
+GH emul ROM 213.6 KiB = 218.7 KB
+GH native QROM 428.2 KiB = 438.5 KB
+GH emul QROM 548.5 KiB = 561.7 KB
+GH87 emul QROM 604.4 KiB = 618.9 KB
+Longfellow 386 386 KiB = 395.3 KB
+BB 988 988 KiB = 1011.7 KB
+Longfellow v2 65 77 KiB = 78.8 KB
+Longfellow v2 65 khoa an 366 KiB = 374.8 KB
+NM i7 833 833 KiB = 853.0 KB
+NM an w1 1343 KiB = 1375.2 KB
+mDL 448 KiB = 458.8 KB
+Dragone 103.6 KiB = 106.1 KB
+i7: LF/GH 32.51111111111111 BB/GH 30.622222222222224 BB26 tren ba may 815.29 1761 1378
+Feneuil 86.5 KB: F2 0.3421965317919075 Fq 0.6543352601156069 khoa an/lo 3.129251700680272
+LF v2 ML-DSA-65 khoa an/lo: prover 8.952380952380953 verifier 6.666666666666667 kich thuoc 4.753246753246753
+QROM/ROM native 2.6596273291925465 emul 2.5678838951310863 thoi gian 2.5950590762620838 2.3976311336717426
+
+== F. Rò rỉ qua thử thách: ví dụ thu nhỏ n=4, |c|=2, t0=(3,-2,1,2), ngưỡng 5
+t0 (3, -2, 1, 2) nhan 16 / 24 bi loai: ['+X^0 -X^1', '-X^0 +X^1', '+X^0 +X^3', '-X^0 -X^3', '+X^1 -X^2', '-X^1 +X^2', '+X^2 -X^3', '-X^2 +X^3']
+    +X^0 +X^1 [1, 1, -1, 3] 3
+    +X^0 -X^1 [5, -5, 3, 1] 5
+    +X^0 +X^2 [2, -4, 4, 0] 4
+    +X^0 -X^2 [4, 0, -2, 4] 4
+    +X^0 +X^3 [5, -3, -1, 5] 5
+    +X^0 -X^3 [1, -1, 3, -1] 3
+t0 (3, 2, 1, -2) nhan 16 / 24 bi loai: ['+X^0 +X^1', '-X^0 -X^1', '+X^0 -X^3', '-X^0 +X^3', '+X^1 +X^2', '-X^1 -X^2', '+X^2 +X^3', '-X^2 -X^3']
+    +X^0 +X^1 [5, 5, 3, -1] 5
+    +X^0 -X^1 [1, -1, -1, -3] 3
+    +X^0 +X^2 [2, 4, 4, 0] 4
+    +X^0 -X^2 [4, 0, -2, -4] 4
+    +X^0 +X^3 [1, 1, 3, 1] 3
+    +X^0 -X^3 [5, 3, -1, -5] 5
+|A1|,|A2|,|A1&A2| 16 16 8
+tau*2^(d-1): {'44': (159744, 95232), '65': (200704, 261888), '87': (245760, 261888)}
+chi phi hint: ||ct0||_1 ky vong cho moi he so ~ sqrt(2/pi)*sqrt(tau/3)*2^12  {'44': 63.4, '65': 38.8, '87': 57.2} omega {'44': 80, '65': 55, '87': 75}
+
+== G. Cỡ mẫu 1/eps^2
+44 trung vi eps=2^-9.06  1/eps^2 = 2^18.12 = 2.85e+05
+65 trung vi eps=2^-10.68  1/eps^2 = 2^21.36 = 2.69e+06
+87 trung vi eps=2^-9.33  1/eps^2 = 2^18.66 = 4.14e+05
+44 an w1 eps=2^-8.83  1/eps^2 = 2^17.66 = 2.07e+05
+65 an w1 eps=2^-10.73  1/eps^2 = 2^21.46 = 2.88e+06
+87 an w1 eps=2^-9.4  1/eps^2 = 2^18.80 = 4.56e+05
+44 canh eps=2^-20.93  1/eps^2 = 2^41.86 = 3.99e+12
+65 canh eps=2^-23.0  1/eps^2 = 2^46.00 = 7.04e+13
+87 canh eps=2^-21.83  1/eps^2 = 2^43.66 = 1.39e+13
+vong 16: loi the 0.00041699999999999626 log2 -11.227664995879524 z = 38.520809960331896
+trong A2 ngoai A1: ['+X^0 -X^1', '-X^0 +X^1', '+X^0 +X^3', '-X^0 -X^3', '+X^1 -X^2', '-X^1 +X^2', '+X^2 -X^3', '-X^2 +X^3']  xac suat 0.5
+
+== H. Phép thử cạnh: xác suất có đa thức đúng hai cạnh
+44 mot he so 0.0009776363157107816 2^ -10.0 mot da thuc 0.02433 ca khoa 0.0938
+65 mot he so 0.0009776363157107816 2^ -10.0 mot da thuc 0.02433 ca khoa 0.1374
+87 mot he so 0.0009776363157107816 2^ -10.0 mot da thuc 0.02433 ca khoa 0.1789
+
+== I. Kiểm phương trình modulo ở số mũ, F_32 = F_2[X]/(X^5+X^2+1), cấp nhóm 31
+S = 9 k = 1 X^3 0b1000 X^6 0b1010 tich 0b11010 X^9 0b11010
+x=(1,1,0): S = 8, S-C = 6; cac gia tri X^(2+7k): {0: '0b100', 1: '0b11010', 2: '0b11011'} X^8 0b1101
+
+== K. Chi phí biên của một hoán vị Keccak
+edaBitE KB/hoan vi: 28.285714285714285 15.571428571428571  ms: 24.571428571428573 64.85714285714286
+vole-mole byte/hoan vi: 8000 bit * 1.4575260070009368 /8 = 1457.5260070009367  116 hoan vi: 169.07301681210865 KB
+SmallWood+ KB/hoan vi: 2.96 bien 0.3738461538461539  ms bien 2.3188888888888886  116 hoan vi (ms): 308.0022222222222 xac minh bien 0.5222222222222223
+GordieHowe bit cam ket/hoan vi: 38400  10 hoan vi (KB): 48.0
+
+== L. Kích thước dữ liệu ma trận A của khóa thiết bị (KB)
+44 he so 4096 KB 11.776
+65 he so 7680 KB 22.08
+87 he so 14336 KB 41.216
+tang gia tri cam ket SmallWood+: 35056 trong do t1 10240 ma tran 23152

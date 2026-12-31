@@ -1,0 +1,36 @@
+# nhóm	tên	khóa	trang có địa chỉ	địa chỉ	nội dung	dùng trong đề tài
+luoi	LaZer	lyubashevsky2024lazer	5	github.com/lazer-crypto/lazer	Thư viện C có giao diện Python~\cite[tr.~3, 5]{lyubashevsky2024lazer}; cài đặt LNP22 và LaBRADOR; có ví dụ chứng chỉ ẩn danh và gộp chữ ký	Phần lưới của B3; mốc so sánh cho Chương~\ref{ch:chung-chi-luoi}
+luoi	Greyhound, LaBRADOR	nguyen2024greyhound	28	github.com/lattice-dogs/labrador	Mã C dùng tập lệnh AVX-512, đo trên một luồng~\cite[tr.~28]{nguyen2024greyhound}	Đo chứng minh lưới gọn; chưa có tính ZK (Mục~\ref{sec:ch6-labrador})
+luoi	aggregate-falcon	aardal2024falcon	8	github.com/dfaranha/aggregate-falcon	Mã đi kèm bài gộp chữ ký Falcon bằng LaBRADOR, dùng cho ước lượng tham số	Tham khảo cách đưa phương trình xác minh chữ ký lưới vào LaBRADOR
+luoi	LBZKP	lyubashevsky2022lnp	50	github.com/khalvador/LBZKP	Script Sage chọn tham số cho LNP22	Ước lượng kích thước trước khi viết mã ở B3
+luoi	lantern	nguyen2022thesis	172	github.com/khalvador/lantern	Script tham số đi kèm luận án của Nguyen	Như trên; đối chiếu với LBZKP
+luoi	lwe-estimator	albrecht2015concrete	1	bitbucket.org/malb/lwe-estimator	Bộ ước lượng chi phí các tấn công LWE; bài viết không còn được cập nhật, công cụ thì có~\cite[tr.~1]{albrecht2015concrete}	Kiểm mức an toàn của mọi tham số lưới; ghi lại phiên bản đã dùng
+bam	longfellow-zk	frigo2024ecdsa	5	github.com/google/longfellow-zk	Cài đặt Ligero kết hợp giao thức kiểm tổng của Frigo và shelat; có mạch xác minh ML-DSA~\cite[tr.~36]{sharp2026enriching}; đặc tả là bản nháp Internet~\cite{draft-longfellow}	Mốc cho chứng chỉ giữ nguyên chữ ký; nền so sánh của B1
+bam	GordieHowe	sharp2026enriching	39	github.com/cmlsharp/gordiehowe	Mã của GordieHowe, do bài đồng hành về chứng chỉ công bố; Dragone và cộng sự đã đo lại hệ này bằng mã của các tác giả~\cite[tr.~15]{dragone2026rerandomize}	Mốc chứng minh ML-DSA có tham số ROM và QROM cho B1, B3 và B5
+bam	SmallWood (Python)	feneuil2025capss	17	github.com/CryptoExperts/smallwood-python	Bản cài đặt bằng Python của SmallWood	Thử mạch nhỏ và tham số trước khi viết bản tối ưu
+bam	SmallWood	feneuil2025capss	17	github.com/CryptoExperts/smallwood	Bản cài đặt tối ưu bằng C cho một số thể hiện chọn lọc của CAPSS	Nền cho B2 và phần hàm băm của B3
+bam	CAPSS-aggregation	feneuil2025capss	21	github.com/CryptoExperts/capss-aggregation	Gộp chữ ký CAPSS và chứng minh sở hữu chứng chỉ bằng Aurora~\cite[tr.~21--23]{feneuil2025capss}	Tham khảo cho phương án chứng chỉ phái sinh
+bam	libiop	bensasson2019aurora	6	github.com/scipr-lab/libiop	Thư viện các hệ chứng minh dựa trên IOP, trong đó có Aurora; được Loquat dùng lại~\cite[tr.~6]{zhang2024loquat}	Đo đối chứng hệ R1CS dựa trên hàm băm
+bam	WHIR	arnon2025whir	7	github.com/WizardOfMenlo/whir	Cài đặt Rust trên nền arkworks~\cite[tr.~7, 43]{arnon2025whir}	Thử lược đồ cam kết đa thức có xác minh nhanh; tham số phải theo Mục~\ref{sec:ch4-khoang-ho}
+bam	Binius	frigo2024ecdsa	40	gitlab.com/IrreducibleOSS/binius	Cài đặt Rust trên tháp trường nhị phân~\cite[tr.~40]{diamond2023binius}	Đo riêng phần Keccak
+bam	Plonky3	ernstberger2024zkbench	23	github.com/Plonky3/Plonky3	Bộ công cụ STARK, làm đối chứng về Keccak trong bài Binius~\cite[tr.~40]{diamond2023binius}	Đo đối chứng phần Keccak
+bam	pq-anon-creds	policharla2023zkdilithium	9	github.com/guruvamsi-policharla/pq-anon-creds	Mạch STARK cho zkDilithium trên thư viện Winterfell	Đối chứng khi được phép sửa chữ ký
+vole	vole-mole	volemole-readme	web	github.com/cloudflareresearch/vole-mole	Mã C++ cho chữ ký mù, thẻ che giấu bên cấp và thẻ tín dụng ẩn danh, dựa trên chữ ký UOV và VOLEitH; tệp README ghi mã là thử nghiệm và chưa được kiểm toán~\cite{volemole-readme}	Đối chứng VOLEitH cho B1; phần ML-DSA nằm ở yêu cầu hợp nhất số 49, còn là bản nháp~\cite{volemole-pr49}
+vole	faest-rs	baum2023faest	37	github.com/faest-sign/faest-rs	Cài đặt Rust của FAEST; bài VOLEitH dùng nhánh \texttt{crypto-2023}	Học cấu trúc cam kết VOLE và cây GGM
+vole	swanky	baum2026edabite	32	github.com/GaloisInc/swanky	Bộ thư viện tính toán nhiều bên; edaBitE dùng một bản phân nhánh, công bố ẩn danh tại địa chỉ nêu trong bài~\cite[tr.~34--35]{baum2026edabite}	Dựng lại số đo của edaBitE
+vole	EMP-toolkit	yang2021quicksilver	26	github.com/emp-toolkit	Bộ công cụ chứa cài đặt QuickSilver với bên xác minh được chỉ định	Kiểm mạch trước khi chuyển sang VOLEitH
+vole	MP-SPDZ	escudero2020edabits	39	github.com/data61/MP-SPDZ	Khung tính toán nhiều bên, có cài đặt edaBit	Tham khảo cách nối miền nhị phân và số học
+vole	ZKBoo	giacomelli2016zkboo	11	github.com/Sobuno/ZKBoo	Mã đi kèm bài ZKBoo, chứng minh nghịch ảnh SHA	Bài tập nhập môn MPC-in-the-head
+cc	pqzk-blns	slamanig2025privacy	14	github.com/Cybersecurity-LINKS/pqzk-blns	Cài đặt C++ của khung BLNS do Margaria và cộng sự thực hiện~\cite{margaria2025implementation}	Mốc thời gian cho chứng chỉ lưới (Mục~\ref{sec:ch9-cai-dat})
+cc	lattice-anonymous-credentials	argo2024practical	9	github.com/Chair-for-Security-Engineering/lattice-anonymous-credentials	Cài đặt C của Argo và cộng sự, một phần trên thư viện FLINT, chưa chạy theo thời gian hằng~\cite[tr.~71--72]{argo2024practical}	Mốc so sánh chính của hướng chữ ký chuyên dụng
+cc	pq-anoncred	dragone2026rerandomize	12	github.com/device-binding-rmldsa/pq-anoncred	Nguyên mẫu Python trên LaZer	Mốc đối chứng cho B1 và B6
+cc	lattice-epid	jeudy2025epid	47	github.com/latticeepid/lattice-epid	Script chọn tham số trên bộ ước lượng lưới; không phải cài đặt giao thức	Ước lượng chi phí thu hồi theo chữ ký
+cc	Nowhere Man (nguyên mẫu)	abouhaidar2026nowhere	16	doi.org/10.5281/zenodo.22793031	Gói tái lập kết quả của bài	Đối chứng phần thiết bị cho B3, B4 và B6
+cc	zkcreds-rs	rosenberg2023zkcreds	9	github.com/rozbb/zkcreds-rs	Thư viện Rust của zk-creds; dùng Groth16 nên không hậu lượng tử	Tham khảo mạch danh sách Merkle
+cc	Spartan2	kaviani2026vega	18	github.com/microsoft/spartan2	Hệ chứng minh nền của Vega; văn bản bài không ghi địa chỉ mã riêng của Vega	Tham khảo cách tách phần tính trước
+an	dudect	reparaz2017dudect	2	github.com/oreparaz/dudect	Công cụ thống kê phát hiện rò rỉ thời gian, khoảng 300 dòng C~\cite[tr.~2]{reparaz2017dudect}	Kiểm bên chứng minh và mã ký ở B6
+an	neon-ntt	becker2022neon	2	github.com/neon-ntt/neon-ntt	Cài đặt NTT cho Kyber, Saber và Dilithium trên ARM Neon	Nền tối ưu số học trên điện thoại ở B6
+an	formosa-crypto/dilithium	barbosa2023fixing	7	github.com/formosa-crypto/dilithium	Chứng minh kiểm bằng máy trong EasyCrypt cho Dilithium	Mẫu chứng minh hình thức cho B5
+an	pq-crystals/dilithium	spec-dilithium	1	github.com/pq-crystals/dilithium	Mã tham chiếu của Dilithium	Sinh dữ liệu thử; phải đối chiếu khác biệt với FIPS 204
+an	leaky-LWE-Estimator	spec-dilithium	38	github.com/lducas/leaky-LWE-Estimator	Bộ ước lượng tấn công lưới có thông tin phụ	Đánh giá hậu quả của rò rỉ (Mục~\ref{sec:ch10-ro-ri})
+an	sdith-impl-release	aguilar2023sdith	31	github.com/sandbox-quantum/sdith-impl-release	Cài đặt chữ ký Hypercube-SDitH	Tham khảo MPC-in-the-head

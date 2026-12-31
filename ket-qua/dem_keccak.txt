@@ -1,0 +1,118 @@
+SỐ HOÁN VỊ KECCAK-F[1600] VÀ SỐ PHÉP NHÂN KHI XÁC MINH ML-DSA VÀ SLH-DSA
+Tính theo FIPS 204 và FIPS 205 bằng code/dem_keccak.py. Hai chuẩn không nêu các số này.
+"tr." là trang của tệp PDF trong refs/pdf/1-chuan-va-phap-ly/.
+
+1. CÁCH ĐẾM
+- SHAKE nhận x byte, xuất y byte: số hoán vị = floor(x/rate) + 1 + (ceil(y/rate) - 1),
+  rate = 168 byte với SHAKE128 và 136 byte với SHAKE256 (FIPS 202 tr. 28-29).
+  Đã đối chiếu công thức với một bản Keccak tự cài có bộ đếm và với hashlib ở 64 cặp độ dài.
+- Thông điệp 32 byte, ctx rỗng, trừ mục 4. M' = 0x00 || |ctx| || ctx || M (FIPS 204 tr. 28, FIPS 205 tr. 51).
+- Khóa ẩn: người xác minh không biết khóa công khai của bên cấp, nên ExpandA(rho) và tr = H(pk)
+  phải nằm trong quan hệ cần chứng minh. Khóa lộ: hai phần này được tính bên ngoài.
+- Đổi ra cổng AND: 38400 cổng mỗi hoán vị (bước chi, 1600 bit, 24 vòng; FIPS 202 tr. 23).
+
+2. ML-DSA.VERIFY: SỐ HOÁN VỊ KECCAK-F (Thuật toán 8, tr. 37)
+Thành phần                                   ML-DSA-44  ML-DSA-65  ML-DSA-87
+----------------------------------------------------------------------------
+ExpandA: k*l lần SHAKE128, mỗi lần 5 khối           80        150        280
+tr = H(pk, 64)                                      10         15         20
+mu = H(tr || M', 64)                                 1          1          1
+SampleInBall                                         1          1          1
+Băm cuối H(mu || w1Encode(w1'), lambda/4)            7          7          9
+TỔNG, khóa ẩn                                       99        174        311
+TỔNG, khóa lộ                                        9          9         11
+Cổng AND, khóa ẩn                              3801600    6681600   11942400
+Cổng AND, khóa lộ                               345600     345600     422400
+Tỉ phần ExpandA khi khóa ẩn (%)                   80.8       86.2       90.0
+Độ dài w1Encode (byte)                             768        768       1024
+
+Giải thích:
+- ExpandA cần 256 hệ số, mỗi hệ số 3 byte, tức ít nhất 768 byte: 4 khối (672 byte) không đủ, 5 khối
+  cho 280 ứng viên. Xác suất một đa thức cần khối thứ sáu là 2^-132.4.
+- SampleInBall của ML-DSA-44 đọc trung bình 50.2 byte; xác suất vượt một khối 136 byte là 2^-202.9.
+- SampleInBall của ML-DSA-65 đọc trung bình 62.3 byte; xác suất vượt một khối 136 byte là 2^-140.3.
+- SampleInBall của ML-DSA-87 đọc trung bình 76.2 byte; xác suất vượt một khối 136 byte là 2^-87.7.
+  Kiểm lại: cùng phép đệ quy cho giới hạn 221 byte ở Phụ lục C (tr. 62-63), nơi chuẩn yêu cầu xác suất
+  dưới 2^-256 với tau = 60. Ghi chú đọc 08 ghi 2^-206/-143/-90 cho cột một khối; dùng số ở tệp này.
+
+3. ML-DSA.VERIFY: PHÉP NHÂN MODULO q = 8380417 (dòng 9, tr. 37; NTT tr. 53-54; tích điểm tr. 55-56)
+Thành phần                                    ML-DSA-44  ML-DSA-65  ML-DSA-87
+-----------------------------------------------------------------------------
+NTT thuận, khóa ẩn: l (z) + 1 (c) + k (t1)            9         12         16
+NTT thuận, khóa lộ: l + 1                             5          6          8
+NTT ngược: k                                          4          6          8
+Tích điểm đa thức: k*l + k                           20         36         64
+Phép nhân hệ số trong tích điểm (x 256)            5120       9216      16384
+Phép nhân bướm, khóa ẩn (1024 mỗi NTT)            13312      18432      24576
+Phép nhân bướm, khóa lộ                            9216      12288      16384
+Phép nhân với 256^-1 trong NTT ngược               1024       1536       2048
+TỔNG phép nhân, khóa ẩn                           19456      29184      43008
+TỔNG phép nhân, khóa lộ                           15360      23040      34816
+Phép nhân hai biến ẩn, khóa ẩn                     5120       9216      16384
+Phép nhân hai biến ẩn, khóa lộ                        0          0          0
+Hệ số của z phải kiểm chuẩn (256 l)                1024       1280       1792
+Hệ số qua UseHint (256 k)                          1024       1536       2048
+
+Giải thích: phép nhân trong NTT luôn có một thừa số là hằng số, nên là phép tuyến tính đối với hệ
+chứng minh. Khi khóa lộ, ma trận A và t1 cũng là hằng số nên dòng 9 hoàn toàn tuyến tính theo z và c;
+phần phi tuyến còn lại là Keccak, SampleInBall, kiểm chuẩn và UseHint.
+
+4. ML-DSA.VERIFY: ẢNH HƯỞNG CỦA ĐỘ DÀI THÔNG ĐIỆP (số hoán vị, ctx rỗng)
+|M| (byte)    riêng mu   44 ẩn   44 lộ   65 ẩn   65 lộ   87 ẩn   87 lộ
+----------------------------------------------------------------------
+32                   1      99       9     174       9     311      11
+69                   1      99       9     174       9     311      11
+70                   2     100      10     175      10     312      12
+500                  5     103      13     178      13     315      15
+1000                 8     106      16     181      16     318      18
+1500                12     110      20     185      20     322      22
+2000                16     114      24     189      24     326      26
+4000                30     128      38     203      38     340      40
+
+5. SLH-DSA.VERIFY, CÁC BỘ SHAKE: SỐ LẦN GỌI HÀM BĂM (Thuật toán 20 tr. 46, 17 tr. 42, 13 tr. 38, 11 tr. 35, 8 tr. 31)
+Bộ            F ít nhất  F tr.bình  F nhiều nhất  F cố định       H   T_len     T_k   H_msg  Tổng tr.bình
+---------------------------------------------------------------------------------------------------------
+SHAKE-128s          329     1883.9          3584       3689     231       7       1       1        2123.9
+SHAKE-128f         1023     5909.7         11253      11583     264      22       1       1        6197.7
+SHAKE-192s          332     2750.2          5267       5372     301       7       1       1        3060.2
+SHAKE-192f         1023     8623.2         16533      16863     330      22       1       1        8977.2
+SHAKE-256s          382     4069.4          7942       8062     372       8       1       1        4451.4
+SHAKE-256f          800     8635.7         16865      17120     383      17       1       1        9037.7
+
+6. SLH-DSA.VERIFY, CÁC BỘ SHAKE: SỐ HOÁN VỊ KECCAK-F
+Bộ            mỗi T_len     T_k   H_msg  ít nhất  tr.bình  nhiều nhất  cố định  AND tr.bình (triệu)
+---------------------------------------------------------------------------------------------------
+SHAKE-128s            5       3       1      599   2153.9        3854     3959                 82.7
+SHAKE-128f            5       5       1     1403   6289.7       11633    11963                241.5
+SHAKE-192s           10       4       1      708   3126.2        5643     5748                120.0
+SHAKE-192f           10       7       1     1581   9181.2       17091    17421                352.6
+SHAKE-256s           17       6       1      897   4584.4        8457     8577                176.0
+SHAKE-256f           17       9       1     1482   9317.7       17547    17802                357.8
+
+Giải thích:
+- F = k + tổng số bước của các chuỗi WOTS+; H = k*a + h; T_len gọi d lần; T_k và H_msg một lần.
+  Mỗi lần gọi F hoặc H tốn một hoán vị vì đầu vào dài nhất là 32 + 32 + 64 = 128 byte.
+- Số bước WOTS+ phụ thuộc giá trị được ký: 45 / 267.1 / 510; 45 / 390.5 / 750; 45 / 505.9 / 990 cho n = 16, 24, 32
+  (ít nhất / trung bình / nhiều nhất mỗi chữ ký WOTS+). Trung bình tính chính xác với giá trị phân bố đều.
+- "Cố định": mạch luôn chạy đủ 15 bước cho cả len = 2n + 3 chuỗi để số bước không để lộ giá trị được ký.
+- So sánh: SHAKE-128s trung bình gấp 21.8 lần ML-DSA-44 khóa ẩn và 239.3 lần khóa lộ.
+
+7. ĐỐI CHIẾU
+- Chạy có bộ đếm ML-DSA-44: 99 hoán vị, 9 NTT, 4 NTT ngược, 19456 phép nhân: khớp công thức.
+- Chạy có bộ đếm ML-DSA-65: 174 hoán vị, 12 NTT, 6 NTT ngược, 29184 phép nhân: khớp công thức.
+- Chạy có bộ đếm ML-DSA-87: 311 hoán vị, 16 NTT, 8 NTT ngược, 43008 phép nhân: khớp công thức.
+- Chạy SHAKE-128s trên 200 chữ ký ngẫu nhiên: trung bình 2152.7 hoán vị, công thức 2153.9.
+- Chạy SHAKE-128f trên 100 chữ ký ngẫu nhiên: trung bình 6286.6 hoán vị, công thức 6289.7.
+- Chạy SHAKE-192s trên 50 chữ ký ngẫu nhiên: trung bình 3135.3 hoán vị, công thức 3126.2.
+- Chạy SHAKE-192f trên 50 chữ ký ngẫu nhiên: trung bình 9190.8 hoán vị, công thức 9181.2.
+- Chạy SHAKE-256s trên 50 chữ ký ngẫu nhiên: trung bình 4578.6 hoán vị, công thức 4584.4.
+- Chạy SHAKE-256f trên 50 chữ ký ngẫu nhiên: trung bình 9298.5 hoán vị, công thức 9317.7.
+- EIP-8051 (refs/web/eip8051.md, mục "Precompiled contract gas usage"), NTT thuận, mức 65/87: (12, 16); ở đây (12, 16): khớp.
+- EIP-8051 (refs/web/eip8051.md, mục "Precompiled contract gas usage"), NTT ngược, mức 65/87: (6, 8); ở đây (6, 8): khớp.
+- EIP-8051 (refs/web/eip8051.md, mục "Precompiled contract gas usage"), tích điểm, mức 65/87: (36, 64); ở đây (36, 64): khớp.
+- EIP-8051 (refs/web/eip8051.md, mục "Precompiled contract gas usage"), Keccak-f của ExpandA, mức 65/87: (150, 280); ở đây (150, 280): khớp.
+- EIP-8051 (refs/web/eip8051.md, mục "Precompiled contract gas usage"), Keccak-f của tr, mu, c và băm cuối, mức 65/87: (24, 31); ở đây (24, 31): khớp.
+- EIP-8051 không xét ML-DSA-44 nên mức này chỉ được kiểm bằng lần chạy có bộ đếm.
+- Ghi chú đọc 08 (ghi-chu/08-chuan-nen-tang-cai-dat.md): 99/174/311 (khóa ẩn), 9/9/11 (khóa lộ) và
+  2154, 6290, 3126, 9181, 4584, 9318 (SLH-DSA trung bình, theo thứ tự các bộ ở mục 6).
+  Kết quả: khớp (sai khác dưới 1 do làm tròn).

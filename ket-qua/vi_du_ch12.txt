@@ -1,0 +1,62 @@
+CHƯƠNG 12: SỐ TỰ TÍNH (ngoại suy thô, chưa phải số đo)
+
+A. VÍ DỤ XUYÊN SUỐT: NGÂN SÁCH KÍCH THƯỚC CỦA B4 SO VỚI SMALLWOOD+ MDOC (ML-DSA-44, ROM)
+   SmallWood+ mdoc: F2 78.2 + Fq 121.2 + nhất quán 0.3 = 199.7 KB (bài ghi 199.7)
+   Tỉ lệ phần Fq: 60.7%, phần F2: 39.2%
+   Thêm 1 hoán vị thuộc tính + 13 hoán vị thu hồi: 154 hoán vị, F2 ≈ 83.4 KB
+      Ngân sách Fq để nhỏ hơn 199,7 KB: 116.0 KB (giảm 4.3% so với 121,2)
+      Ngân sách Fq để nhỏ hơn 100 KB : 16.3 KB (giảm 86.6%)
+      Thời gian phần F2 thêm: 32 ms (chi phí biên đo riêng mạch Keccak)
+   Thêm 2 hoán vị thuộc tính + 15 hoán vị thu hồi: 157 hoán vị, F2 ≈ 84.6 KB
+      Ngân sách Fq để nhỏ hơn 199,7 KB: 114.8 KB (giảm 5.2% so với 121,2)
+      Ngân sách Fq để nhỏ hơn 100 KB : 15.1 KB (giảm 87.5%)
+      Thời gian phần F2 thêm: 39 ms (chi phí biên đo riêng mạch Keccak)
+   Che giấu bên cấp bằng ExpandA trong mạch (+106 hoán vị): F2 thêm 39.6 KB
+   Áp hệ số QROM (2.28, 2.66) cho 199,7 KB: 455 đến 531 KB (giả định)
+   Áp hệ số QROM cho riêng F2 ≈ 83.8 KB: 191 đến 223 KB
+
+B. B6: MỨC TĂNG TỐC CẦN CÓ ĐỂ ĐẠT NGƯỠNG TRÊN ĐIỆN THOẠI
+   Ngưỡng 3 s trên điện thoại, tỉ số 1.9: cần ≤ 1.58 s trên Core Ultra 7 255H, tăng tốc 9.8 lần so với 15,5 s
+   Ngưỡng 3 s trên điện thoại, tỉ số 2.8: cần ≤ 1.07 s trên Core Ultra 7 255H, tăng tốc 14.5 lần so với 15,5 s
+   Ngưỡng 5 s trên điện thoại, tỉ số 1.9: cần ≤ 2.63 s trên Core Ultra 7 255H, tăng tốc 5.9 lần so với 15,5 s
+   Ngưỡng 5 s trên điện thoại, tỉ số 2.8: cần ≤ 1.79 s trên Core Ultra 7 255H, tăng tốc 8.7 lần so với 15,5 s
+   Ngoại suy hiện tại: 29 đến 43 s; Raspberry Pi 4: 78 s
+   Mốc: Longfellow mdoc ECDSA 931 ms Pixel 9, 437 ms iPhone 15+ (frigo2024ecdsa tr. 39)
+
+C. B1: KÍCH THƯỚC MA TRẬN ĐO
+   Đầy đủ: 6 hệ x 3 biến thể x 4 bộ tham số x 2 mô hình x 2 máy x 2 chế độ luồng = 576 cấu hình
+   Lõi (5 hệ dựa trên hàm băm, ML-DSA-44, 1 luồng): 60 cấu hình
+   Tổng thời gian tạo một lượt 5 hệ (ROM, máy tính): 5068 ms
+   100 lần chạy mỗi cấu hình (như Dragone tr.16): ROM 507 s, QROM (x2.66) 1348 s; ba biến thể: 1.55 giờ
+   Trên thiết bị (x2.8): 4.33 giờ
+
+D. LỘ TRÌNH 48 THÁNG: SỐ VIỆC CHẠY ĐỒNG THỜI
+   Tháng :  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
+   Số bài:  0  0  0  1  1  1  1  1  1  1  1  2  1  2  2  2  2  3  3  3  2  2  2  3  3  3  2  2  2  2  2  3  2  2  1  1  1  1  1  1  1  1  0  0  0  0  0  0
+   Nhiều nhất 3 bài cùng lúc, ở các tháng [18, 19, 20, 24, 25, 26, 32]
+   Tổng số bài-tháng: 68; số tháng không có bài nào đang làm: [1, 2, 3, 43, 44, 45, 46, 47, 48]
+   B1: làm 4-12 (9 tháng), nộp 10-14
+   B2: làm 12-20 (9 tháng), nộp 16-22
+   B3: làm 14-26 (13 tháng), nộp 22-28
+   B5: làm 18-32 (15 tháng), nộp 26-34
+   B4: làm 24-34 (11 tháng), nộp 30-36
+   B6: làm 32-42 (11 tháng), nộp 38-44
+
+E. B2: KHẤU HAO CHỨNG MINH SLH-DSA MỘT LẦN TRONG CHỨNG CHỈ PHÁI SINH
+   Một lần: 1506 KB, 9.2 s; mỗi lần trình diện (143 hoán vị): 79.3 KB, 0.37 s
+   Số lần trình diện để phần một lần dưới 10% chi phí trung bình mỗi lần: 190 (kích thước), 249 (thời gian)
+
+F. ĐỐI CHIẾU KẾ HOẠCH CÔNG BỐ: ĐỀ CƯƠNG (4 BÀI) VÀ SÁCH (6 BÀI)
+   Benchmark              12-16  ->  B1 10-14  (dời -2 / -2 tháng)
+   Arithmetization        22-28  ->  B3 22-28  (dời +0 / +0 tháng)
+   Giao thức chứng chỉ    32-38  ->  B4 30-36  (dời -2 / -2 tháng)
+   Thiết bị               40-44  ->  B6 38-44  (dời -2 / +0 tháng)
+   Thêm mới: B2 16-22, B5 26-34
+
+G. B3: PHẦN ĐẠI SỐ CỦA CHỮ KÝ THIẾT BỊ TRONG SMALLWOOD+ MDOC (ước lượng tỉ lệ)
+   Giá trị cam kết: khóa ẩn 51520, khóa lộ 16464; tỉ lệ của chữ ký thiết bị 75.8%
+   Nếu kích thước Fq tỉ lệ thuận với số giá trị cam kết: thiết bị ≈ 91.8 KB, bên cấp ≈ 29.4 KB
+   (giả định thô: SmallWood+ dưới tuyến tính, nên tỉ lệ thật khác)
+   Kiểm khoảng z bằng LNP22 (Chương 6): 46 KB, tức 50% phần thiết bị ước lượng
+   Ngân sách Fq 114.8 KB -> phần lưới của thiết bị phải ≤ 85.4 KB (giữ phần bên cấp như SmallWood+)
+   Ngân sách Fq 15.1 KB -> phần lưới của thiết bị phải ≤ -14.3 KB (giữ phần bên cấp như SmallWood+)

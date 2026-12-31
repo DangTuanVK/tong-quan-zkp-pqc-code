@@ -1,0 +1,71 @@
+CHƯƠNG 11: SỐ TỰ TÍNH (ngoại suy thô, chỉ phần băm trừ khi ghi khác)
+
+Chi phí biên SmallWood+: 0.3738 KB và 2.319 ms mỗi hoán vị
+
+A. VÍ DỤ XUYÊN SUỐT: NGÂN SÁCH HOÁN VỊ CỦA MỘT BẢN TRÌNH DIỆN ĐỦ CHỨC NĂNG (ML-DSA-44)
+   Bên cấp ký chứng chỉ |M| byte; thiết bị ký nonce 32 byte với khóa ẩn;
+   thu hồi bằng cây Merkle SHAKE256 2^20 mục; mạch cố định theo Phụ lục C FIPS 204.
+   |M| =    32 byte: N_mu = 1
+   |M| =   500 byte: N_mu = 5
+   |M| =  1500 byte: N_mu = 12
+   |M| =  2231 byte: N_mu = 17
+
+   |M| = 500 byte
+   Cấu hình                                       hoán vị  SW+ (KB)  SW+ (s)  v-m (KB)
+   Bên cấp lộ khóa                                     14      31.1     0.07      20.4
+   + chữ ký thiết bị, khóa ẩn                         130      74.5     0.34     189.8
+   + thu hồi cây Merkle (13)                          143      79.3     0.37     208.8
+   + che giấu bên cấp bằng ExpandA trong mạch         249     118.9     0.62     363.5
+   Đối chiếu: mạch mdoc của SmallWood+ có 140 hoán vị (tr. 40), phần F2 78,2 KB.
+   Tỉ lệ thiết bị trong cấu hình đủ (lộ bên cấp): 81.1%
+   Tỉ lệ thu hồi: 9.1% đến 10.3%
+   Che giấu bên cấp thêm 106 hoán vị, tức 74.1%
+
+B. K2: NGOẠI SUY CHI PHÍ PHẦN BĂM CHO CHỮ KÝ SLH-DSA (bộ SHAKE, theo dem_keccak.txt)
+   Bộ           tr.bình  cố định   /116   SW+ KB   SW+ s  v-m MB  eB(4,2) MB  eB(4,2) s
+   SHAKE-128s      2154     3959   34.1     1506     9.2    5.78        61.8        257
+   SHAKE-128f      6290    11963  103.1     4498    27.8   17.47       186.6        776
+   SHAKE-192s      3126     5748   49.6     2175    13.4    8.39        89.7        373
+   SHAKE-256s      4584     8577   73.9     3232    19.9   12.52       133.8        557
+   (/116: số lần so với mạch cố định ML-DSA-44 khóa ẩn; v-m: vole-mole; eB: edaBitE)
+   Tỉ số trung bình 128s / ML-DSA-44 khóa ẩn (99): 21.8
+   Loquat (tr. 52) ước lượng 4172 lần gọi hàm băm khi xác minh SPHINCS+-128s;
+   mạch cố định của sách: F 3689 + H 231 + T_len 7 + T_k 1 + H_msg 1 = 3929
+
+C. K5: GIÁ QROM ĐÃ ĐO (chỉ GordieHowe) VÀ PHÉP THỬ ÁP SANG HỆ KHÁC
+   GH trực tiếp ML-DSA-44 (KiB)       161.0 ->   428.2  hệ số 2.66
+   GH mô phỏng ML-DSA-44 (KiB)        213.6 ->   548.5  hệ số 2.57
+   GH mô phỏng ML-DSA-65 (KiB)        230.4 ->   579.1  hệ số 2.51
+   GH mô phỏng ML-DSA-87 (KiB)        250.8 ->   604.4  hệ số 2.41
+   GH PoP theo Feneuil (KB)           218.6 ->   562.4  hệ số 2.57
+   GH mdoc theo Feneuil (KB)          458.3 ->  1043.3  hệ số 2.28
+   Khoảng hệ số: 2.28 đến 2.66
+   Nếu SmallWood+ PoP 86,5 KB chịu cùng hệ số: 197 đến 230 KB (giả định, chưa có cơ sở)
+   Nếu SmallWood+ mdoc 199,7 KB chịu cùng hệ số: 455 đến 531 KB (giả định, chưa có cơ sở)
+   Nếu vole-mole 29,6 KB chịu cùng hệ số: 67 đến 79 KB (giả định, chưa có cơ sở)
+
+D. K6: TỈ SỐ THỜI GIAN GIỮA THIẾT BỊ YẾU VÀ MÁY TÍNH, CÙNG CHƯƠNG TRÌNH
+   Longfellow mdoc ECDSA: Pixel 9 / amd64 (tr. 39)       1.77
+   Longfellow mdoc ECDSA: iPhone 15+ / amd64 (tr. 39)    0.83
+   rML-DSA tính trước: Galaxy A34 / x86 (tr. 15)         1.89
+   rML-DSA trực tuyến: Galaxy A34 / x86 (tr. 15)         2.02
+   rML-DSA tính trước: RPi 4 / x86 (tr. 15)              5.04
+   GordieHowe ROM 4 luồng: Pi 5 / EPYC (tr. 28)          2.73
+   GordieHowe QROM 4 luồng: Pi 5 / EPYC (tr. 28-29)      2.83
+   Nowhere Man bridged: iPhone 17 / M4 (tr. 13-14)       0.92
+   Ngoại suy thô cho SmallWood+ mdoc 15,5 s (Core Ultra 7 255H) với hệ số 1,9 đến 2,8:
+   29 đến 43 s; với hệ số 5,0 (RPi 4): 78 s
+
+E. K1: CÁC PHÉP SO SÁNH TRONG KHO, SỐ HỆ ĐƯỢC ĐẶT CÙNG MÁY
+   Dragone và cộng sự, Hình 9 (i7-11850H, 1 nhân)       6 hệ
+   Sharp và cộng sự, Hình 6-7 (EPYC 9754)               3 hệ
+   vole-mole PR 49 (Ryzen 9 9900X)                      2 hệ
+   Feneuil và cộng sự, Bảng 1 (hai máy)                 3 hệ
+   Hệ chưa từng được đo cùng máy với hệ khác: ['zkDilithium']
+   Hệ chỉ được so khác máy: ['SmallWood+']
+
+F. K5: BA CÁCH GHI MỨC AN TOÀN, QUY VỀ CÙNG ĐỐI THỦ Q = 2^64 TRUY VẤN
+   GordieHowe, tham số ROM, sai số vòng 2^-114, đối thủ cổ điển (Q*eps)     log2 = -50
+   GordieHowe, tham số ROM, đối thủ lượng tử (Q^2*eps)                      log2 = +14  (vô nghĩa, > 1)
+   GordieHowe, tham số QROM, sai số vòng 2^-236, đối thủ lượng tử (Q^2*eps) log2 = -108
+   SmallWood+, 2^-128 mỗi truy vấn cổ điển (Q*eps)                          log2 = -64

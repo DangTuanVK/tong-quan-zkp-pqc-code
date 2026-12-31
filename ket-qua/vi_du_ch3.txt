@@ -1,0 +1,49 @@
+SỐ MINH HỌA CHƯƠNG 3 (tự tính)
+
+1. SCHNORR: p = 23, g = 2 có cấp 11, nhân chứng w = 7, h = g^w = 13
+  lũy thừa của g: [1, 2, 4, 8, 16, 9, 18, 13, 3, 6, 12]
+  r = 4, a = 16, e = 3: h^e = 12, z = 3, g^z = 8, a*h^e = 8
+  r = 4, a = 16, e = 5: h^e = 4, z = 6, g^z = 18, a*h^e = 18
+  trích xuất: (z-z')/(e-e') mod 11 = 7 ; 1/(-2) mod 11 = 5
+  mô phỏng: chọn e = 4, z = 9, tính a = g^z h^(-e) = 8 (g^z = 6, h^e = 18)
+
+2. FIAT-SHAMIR YẾU với hàm băm đồ chơi H(a) = 3a + 1 mod 11
+  a = g^5 = 9, c = H(a) = 6, z = 4; 1/c mod 11 = 2; X = (g^z/a)^(1/c) = 6; g^z = 16, a*X^c = 16
+
+3. TRÍCH XUẤT NỚI LỎNG trên Z_17[X]/(X^4+1), khóa của ví dụ Chương 2
+  c - c' = X - 1; s1* = [-2, 1, 1, -2]  s2* = [1, -1, 0, 2]  (X-1)t = [9, 9, 8, 14]
+  nghịch đảo của X - 1 modulo 17 là [8, 8, 8, 8] : nhân với phần tử ngắn (1,0,0,0) cho [8, 8, 8, 8]
+
+4. KIỂM KHOẢNG 4 BIT trên F_17, v = 13
+  z = (b0..b3, 1, v) = [1, 0, 1, 1, 1, 13]  Az = [1, 0, 1, 1, 13]  Bz = [1, 0, 1, 1, 1]  Cz = [1, 0, 1, 1, 13]
+  AIR: bit từ cao tới thấp [1, 1, 0, 1]  cột s = [0, 1, 3, 6, 13]
+  với 5 bit, các v có hai biểu diễn (v và v+17): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  ML-DSA: 2^23 - q = 8191 ; (q-1)/2^13 = 1023.0  (q-1 = 2^13*1023)
+
+5. TRA BẢNG trên F_17: v = u0 + 4 u1, T = {0,1,2,3}
+  v = 13, 5: f = [1, 3, 1, 1]  m = [0, 3, 0, 1]
+  X = 5: vế trái [3, 15, 3, 3] -> 7 ; vế phải [0, 9, 0, 15] -> 7
+  Plookup: s = [0, 1, 1, 1, 1, 2, 3, 3]  các cặp kề: [(0, 1), (1, 1), (1, 1), (1, 1), (1, 2), (2, 3), (3, 3)]
+  gian lận v = 16 = 0 + 4*4: f = [0, 4, 1, 1] ; số X hợp lệ (không chia cho 0): 12
+  với m = (1,2,1,0): X thỏa [] ; nhiều nhất trên mọi m: 4 giá trị [6, 9, 11, 12] chẳng hạn m = (0, 0, 1, 5)
+  phần tử ngoài bảng lặp 17 lần: 17/(X+4) = 0 trong F_17
+
+6. PEDERSEN khi biết log rời rạc: C = g^m h^r, h = g^7
+  m = 2, r = 3: C = 2; mở thành m' = 5 với r' = 1
+
+7. SỐ BIT SAU FIAT-SHAMIR (bỏ hằng số), Q = 2^64
+  sai số tương tác 2^-128: Q*eps = 2^-64; Q^2*eps = 2^0
+  sai số tương tác 2^-192: Q*eps = 2^-128; Q^2*eps = 2^-64
+  sai số tương tác 2^-256: Q*eps = 2^-192; Q^2*eps = 2^-128
+  lặp 128 lần Sigma thử thách 1 bit: song song 2^128 lần thử; tuần tự trung bình 128*2 = 256 lần băm
+
+8. SỐ RÀNG BUỘC (cách mã hóa thẳng)
+  mỗi vòng: theta 3200 XOR, chi 1600 AND + 1600 XOR; mỗi hoán vị 153600 ràng buộc trên trường nguyên tố, 38400 AND trên F_2, tỉ số 4.0
+  x99: 15206400 và 3801600
+  x116: 17817600 và 4454400
+  Sharp tr.31, 10 hoán vị: 222k (tra bảng), 1478k (Circom): mỗi hoán vị 22,2k và 147,8k, tỉ số 6.66
+  z của ML-DSA-44: |z| < 130994, 261987 giá trị, log2 = 17.9991; 1024 hệ số
+  phân rã bit: 2 x 18 x 1024 = 36864 ràng buộc nhị phân, thêm 2048 ràng buộc ghép lại
+  tra bảng 512 phần tử (2 chữ số 9 bit): 4096 lần tra, 4608 ràng buộc theo công thức k(N+A), k = 1, thêm 2048 ràng buộc ghép lại
+  tổng 38912 và 6656, tỉ số 5.8
+  hiệu ngày sinh: 10916, cần 14 bit; hiệu lớn nhất 99991231 cần 27 bit

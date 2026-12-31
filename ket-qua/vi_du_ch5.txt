@@ -1,0 +1,79 @@
+
+== 1. Phân rã ba nhánh (ZKBoo) cho 6*4 = 24 = 7 mod 17
+phần của a: (3, 9, 11) của b: (2, 8, 11) R: (5, 1, 12)
+phần của c: [1, 10, 13] tổng 7
+gian lận c = 8: sửa phần 3 thành [1, 10, 14] -> thử thách mở (3,1) phát hiện; (1,2), (2,3) xem phần 3 không tính lại
+
+== 2. Số lần lặp MPCitH, sai số 2^-128
+40 bit, 3 bên (2/3): 69 ; n = 16: 10 ; n = 64: 7 ; n = 256: 5
+80 bit, 3 bên (2/3): 137 ; n = 16: 20 ; n = 64: 14 ; n = 256: 10
+128 bit, 3 bên (2/3): 219 ; n = 16: 32 ; n = 64: 22 ; n = 256: 16
+256 bit, 3 bên (2/3): 438 ; n = 16: 64 ; n = 64: 43 ; n = 256: 32
+Picnic, Grover: (3/2)^(t/2) >= 2^128 -> t = 438
+
+== 3. VOLE như cam kết trên F_17: q = u*Delta + v
+w = (6, 4, 7) v = (3, 10, 5) Delta = 9 q = [6, 12, 0]
+mở w1 = 8 cần v' = v1 + (6-8)*Delta = 2
+
+== 4. QuickSilver: B = q1 q2 - q3 Delta = A0 + A1 Delta + A2 Delta^2
+trung thực: A = (13, 16, 0) B = 4 A0 + A1 D = 4
+gian lận w3 = 8: A = (13, 16, 16)
+ví dụ gửi (A0', A1') = (0, 0) qua với Delta = [5, 11]
+số cặp (A0', A1') theo số Delta qua được: {0: 136, 1: 17, 2: 136} -> tối đa 2/17
+
+== 5. Che A0, A1 bằng một VOLE ngẫu nhiên (u*, v*)
+A0~ = 15 A1~ = 11 B~ = 12 kiểm: 12
+
+== 6. VOLE từ N = 4 lá, trên F_17, Delta trong {0,1,2,3}
+r = [5, 11, 2, 14] u = 15 v = 11
+Delta = 0 bên xác minh dùng r_i, i != 0 : q = 11  u*Delta+v = 11
+Delta = 1 bên xác minh dùng r_i, i != 1 : q = 9  u*Delta+v = 9
+Delta = 2 bên xác minh dùng r_i, i != 2 : q = 7  u*Delta+v = 7
+Delta = 3 bên xác minh dùng r_i, i != 3 : q = 5  u*Delta+v = 5
+hiệu chỉnh d = w - u = 8 ; Delta = 2: q + d*Delta = 6 = w*Delta + v = 6
+
+== 7. Cây GGM: N lá, mở N-1 lá
+N = 2^2: 2 hạt giống, 32 byte ở lambda = 128; gửi thẳng 48 byte
+N = 2^4: 4 hạt giống, 64 byte ở lambda = 128; gửi thẳng 240 byte
+N = 2^8: 8 hạt giống, 128 byte ở lambda = 128; gửi thẳng 4080 byte
+N = 2^11: 11 hạt giống, 176 byte ở lambda = 128; gửi thẳng 32752 byte
+
+== 8. Kích thước FAEST v2, công thức đặc tả tr. 14 (bit)
+FAEST-128s tổng 4506.0 byte; đặc tả 4506
+   hiệu chỉnh VOLE và nhân chứng      1760 byte  39.1%
+   mặt nạ bậc 3                        352 byte   7.8%
+   kiểm nhất quán                      198 byte   4.4%
+   mở cây                             1632 byte  36.2%
+   cam kết lá                          528 byte  11.7%
+   phần còn lại                         36 byte   0.8%
+FAEST-128f tổng 5924.0 byte; đặc tả 5924
+FAEST-EM-128s tổng 3906.0 byte; đặc tả 3906
+FAEST-EM-128f tổng 5060.0 byte; đặc tả 5060
+
+== 9. Phần Keccak trong VOLEitH: byte nhân chứng/hoán vị x tau
+ML-DSA-44, khóa lộ (cố định)       n=  10 | bậc 2 (4800 B) tau=16:     768.0 KB | bậc 16 (800 B) tau=16:    128.0 KB, tau=11:     88.0 KB | 1000 B, 1 bit/bit:    10.0 KB
+ML-DSA-44, khóa ẩn (cố định)       n= 116 | bậc 2 (4800 B) tau=16:    8908.8 KB | bậc 16 (800 B) tau=16:   1484.8 KB, tau=11:   1020.8 KB | 1000 B, 1 bit/bit:   116.0 KB
+SLH-DSA-SHAKE-128s, trung bình     n=2154 | bậc 2 (4800 B) tau=16:  165427.2 KB | bậc 16 (800 B) tau=16:  27571.2 KB, tau=11:  18955.2 KB | 1000 B, 1 bit/bit:  2154.0 KB
+SLH-DSA-SHAKE-128s, cố định        n=3959 | bậc 2 (4800 B) tau=16:  304051.2 KB | bậc 16 (800 B) tau=16:  50675.2 KB, tau=11:  34839.2 KB | 1000 B, 1 bit/bit:  3959.0 KB
+
+== 10. Nâng bit lên số mũ: x = 13 = 1101b trong F_32 = F_2[X]/(X^5+X^2+1)
+thừa số: ['0b10', '0b1', '0b10000', '0b1101'] tích: 0b11100 X^13 = 0b11100
+hai cặp trên F_17: x = (13, 6), bit cho (13, 6); chi = (2, 5): E = 56 mod 17 = 5
+X có cấp 31, E = 56 > 30 nên F_32 quá nhỏ cho hai cặp; chi = (1,2): E = 25 mod 17 = 8
+sai x2 = 7: vế F_17 = 10  khác  8
+sai một cặp: số chi_2 lọt = 1 /17
+số lần lặp ML-DSA ceil(128/log2 q) = 6
+
+== 11. So kích thước
+SHA-256 ZKB++/ZKBoo: 401/835.91 = 0.4797167159143927
+Picnic/Fish 10-38: 1.6490866905716093
+KKW 64 / Fish-10-38 (KB): 38.5 118.525
+FAEST v1 128s 5559... v2 4506: tỉ số 0.8105774419859687 EM 0.7026443604964921
+SmallWood/VOLEitH 2^12 cổng, 64 bit: 6.48576512455516 8.933823529411764 256 bit: 10.769858945805495 16.75173210161663
+edaBitE/Mystique 512 cặp: 9.96774193548387
+edaBitE 1011.9 so PR49 29.563: 34.228596556506446  SmallWood 86.5: 11.698265895953757
+PR49: nhân chứng 162264 bit = 20283.0 byte; Keccak 62144+8256+8000 = 0.4831632401518513
+cam kết từng bit thay cho PRG, tau=16: 324.528 KB
+RainHash 448*11 = 4.928 KB; Keccak 800*11 = 8.8
+Loquat/CAPSS Anemoi-3: 5.997474747474747 6.032386202423899 ; so SPHINCS+s 18.601597016740303
+MPCitH gate: 2^20 cổng, VOLEitH 16 bit/cổng = 2.097152 MB; Limbo 42 = 5.505024 MB

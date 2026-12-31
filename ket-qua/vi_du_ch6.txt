@@ -1,0 +1,65 @@
+1. Khoa cua Vi du 2.2 xem nhu cam ket Ajtai [a 1](s1,s2) = t: True
+
+2. Tich trong la he so hang
+ s1(X^-1) = [1, -1, 1, 0]  s1(X^-1)s1(X) = [3, -2, 0, 2]
+ s2(X^-1)s2(X) = [3, 0, 0, 0]  tong ||(s1,s2)||^2 = 6
+
+3. Tran modulo 17
+ v = [4, 1, 0, 0]  ||v||^2 = 17  mod 17 = 0
+ v = [4, 2, 0, 0]  ||v||^2 = 20  mod 17 = 3
+ nhi phan: <x,x-1> voi x=(1,0,1,1): 0 ; voi x=(5,4,2,0): 34 mod 17 = 0
+
+4. ||s1||^2 <= 5 qua phan nhi phan: 5 - 3 = 2 = <(1,2,4,0), theta>
+ theta = [0, 1, 0, 0]  kiem: 5
+
+5. Mat na he so hang
+ f = [0, -2, 0, 2]  g = [0, 5, 11, 2]  gamma = 6  h = gamma f + g = [0, 10, 11, 14]
+ gian lan voi s=(4,2,0,0), khai bao binh phuong 5: f0 = 15 mod 17 = 15 ; so gamma cho he so hang cua h bang 0 khi g0=0: 1 tren 17
+ so lan lap de 17^-L <= 2^-128: 32 ; q = 2^32-99: 4.0
+
+6. Mo che: y, c, z
+ w = [12, 5, 1, 8]  z1 = [5, -2, 2, 4]  z2 = [-3, 7, 2, -5]  a z1 + z2 - c t = [12, 5, 1, 8]
+ ||(z1,z2)||^2 = 136  ||(y1,y2)||^2 = 176
+
+7. Tich theo khe NTT: m co cac khe bang he so cua s1
+ m = [13, 5, 1, 1]  dang doi xung: (-4, 5, 1, 1)  khe: [1, 0, -1, 1]
+ m(m-1)(m+1) = [0, 0, 0, 0]
+
+8. Nang tu mod 17 len so nguyen: a s1 + s2 - t = 17 r
+ ve trai = [-17, 17, -17, -17]  r = [-1, 1, -1, -1] True
+ he so doi xung: a = [3, -3, 5, -8]  t = [-6, 2, -6, -3]  ve trai = [17, -17, 17, 0]  r = [1, -1, 1, 0]
+
+9. Chieu ngau nhien 256 hang, phan tu 0 (1/2), +-1 (1/4)
+ ||s||^2 = 693 ; 300 lan: ||Pi s||^2/||s||^2 nho nhat 95.2, trung binh 128.8, lon nhat 163.4
+ nguong 30; he so noi sqrt(128/30) = 2.066; ty le lan <= 128: 0.49
+
+10. Do dai LNP22 theo cong thuc tr.49 voi tham so tr.51 (vi du As+e=u)
+ bo phan z2,2: True {'t_A va goi y': 3.55, 'phan tu day du cua R_q': 4.0, 'c': 0.05, 'z1': 2.61, 'z2': 3.64, 'z cua phep chieu': 0.49}  tong 14.34 KB  s1=38048 s2=3338 se=4985
+ bo phan z2,2: False {'t_A va goi y': 3.55, 'phan tu day du cua R_q': 4.0, 'c': 0.05, 'z1': 2.61, 'z2': 5.69, 'z cua phep chieu': 0.49}  tong 16.39 KB  s1=38048 s2=3338 se=4985
+
+11. Kiem khoang z cua ML-DSA bang phan bit, theo cong thuc z1 cua tr.49
+ ML-DSA-44: [0, 261986], 18 bit moi he so, 18432 bit tat ca, z1 = 46.3 KB (log2 s1 = 17.22)
+ ML-DSA-65: [0, 1048182], 20 bit moi he so, 25600 bit tat ca, z1 = 64.3 KB (log2 s1 = 17.45)
+ ML-DSA-87: [0, 1048334], 20 bit moi he so, 35840 bit tat ca, z1 = 90.0 KB (log2 s1 = 17.70)
+ trong so ML-DSA-44: 2^0..2^16 va 130915
+ ||z||_2 toi da = 4191776; mot he so co the bang gia tri nay, gap 32 lan nguong
+
+12. Rang buoc Keccak tren F_2, 38400 AND moi hoan vi
+ 44 khoa lo: H=10, 384000 AND = 2^18.55
+ 44 khoa an: H=116, 4454400 AND = 2^22.09
+ 65 khoa an: H=205, 7872000 AND = 2^22.91
+ 87 khoa an: H=368, 14131200 AND = 2^23.75
+ LNP22 cam ket 384000 bit: z1 = 1058 KB
+
+13. Bang 3 cua LaBRADOR, 2^25 rang buoc
+ ti so co nhan chung: [6.42, 7.16, 3.64, 2.29, 1.53, 1.36]  tong dau ra 53.83 KB; lop cuoi 57%
+
+14. Gap tren luoi: B = 16, b = 2, k = 4
+ 13 = [1, 0, 1, 1] ; gap truc tiep n lan voi he so <= 2 va he so no 2d = 128: chuan <= B * (2*128)^n
+ LatticeFold tr.54: 2 k c (b-1) = 4096 < 2^16 = 65536
+
+15. Gop chu ky Falcon-512: kB moi chu ky (N, khong muoi / co muoi)
+ N=500: 146 / 186 byte
+ N=1000: 80 / 120 byte
+ N=2000: 42 / 82 byte
+ N=8192: 11 / 51 byte

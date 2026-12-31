@@ -1,0 +1,23 @@
+PHỤ LỤC B: tệp, mục, mục đã được trích trong 12 chương: [150, 148, 141]
+  số mục theo RQ: {'1': 52, '2': 28, '3': 81, '4': 19, 'nền': 17}
+  bản trong kho không ghi năm: faest-spec-v2, slides-latticefold-chen, draft-libzk
+  chưa chương nào trích: nist2024fips203, spec-sphincsplus, slides-latticefold-chen, grassi2021poseidon, draft-libzk, cloudflare2025pqac, volemole-readme
+PHỤ LỤC A: tổng số tài liệu 43
+  C: 15 tài liệu, 212 trang
+  C1: 2 tài liệu, 36 trang
+  C2: 2 tài liệu, 24 trang
+  C3: 2 tài liệu, 21 trang
+  C4: 2 tài liệu, 25 trang
+  C5: 2 tài liệu, 34 trang
+  C6: 2 tài liệu, 27 trang
+  C7: 2 tài liệu, 30 trang
+  C8: 1 tài liệu, 15 trang
+  N: 10 tài liệu, 144 trang
+  N1: 5 tài liệu, 77 trang
+  N2: 5 tài liệu, 67 trang
+  Q: 18 tài liệu, 228 trang
+  Q1: 5 tài liệu, 70 trang
+  Q2: 4 tài liệu, 44 trang
+  Q3: 5 tài liệu, 75 trang
+  Q4: 4 tài liệu, 39 trang
+PHỤ LỤC C: số công cụ {'luoi': 6, 'bam': 10, 'vole': 6, 'cc': 7, 'an': 6} tổng 35

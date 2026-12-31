@@ -1,0 +1,158 @@
+# khóa	nhãn ngắn	đóng góp chính	RQ	chương gợi ý (chỉ dùng khi chưa chương nào trích)
+#G1	Chuẩn và văn bản pháp lý	1-chuan-va-phap-ly
+nist2015fips202	NIST, FIPS 202	Chuẩn hóa họ SHA-3 và hai hàm có đầu ra mở rộng SHAKE128, SHAKE256 trên hoán vị Keccak	1, 2
+nist2024fips203	NIST, FIPS 203	Chuẩn ML-KEM: đóng gói khóa dựa trên Module-LWE, ba bộ tham số	nền	2
+nist2024fips204	NIST, FIPS 204	Chuẩn ML-DSA: sinh khóa, ký, xác minh; quan hệ trung tâm mà luận án cần chứng minh	1, 2, 3, 4
+nist2024fips205	NIST, FIPS 205	Chuẩn SLH-DSA: chữ ký không trạng thái chỉ dựa trên hàm băm, phát triển từ SPHINCS+	1, 2
+nist2025sp80063-4	NIST, SP 800-63-4	Hướng dẫn định danh số của Hoa Kỳ: xác minh danh tính, xác thực và liên kết danh tính	3
+nist2026ir8547	NIST, IR 8547	Lộ trình chuyển từ thuật toán dễ bị tấn công lượng tử sang chuẩn hậu lượng tử	nền
+spec-falcon	Falcon v1.2	Đặc tả chữ ký Falcon: băm và ký trên lưới NTRU, lấy mẫu bằng biến đổi Fourier nhanh	1
+spec-dilithium	Dilithium v3.1	Đặc tả và tài liệu giải trình của Dilithium, tiền thân của ML-DSA, kèm phân tích an toàn	1, 2
+spec-sphincsplus	SPHINCS+ v3.1	Đặc tả SPHINCS+ với hàm băm có tham số điều chỉnh, tiền thân của SLH-DSA	1	2
+faest-spec-v2	FAEST v2.0	Đặc tả chữ ký dựa trên AES và VOLE-in-the-head, có phần chứng minh an toàn chi tiết	1, 3
+vn-luat-can-cuoc-vbhn189-2026	Luật Căn cước (VBHN 189)	Văn bản hợp nhất Luật Căn cước, gồm sửa đổi năm 2025 và 2026; căn cứ cho yêu cầu ở Việt Nam	3
+#G2	Nền tảng lượng tử và lưới	2-nen-tang-luong-tu-va-luoi
+shor1997polynomial	Shor	Thuật toán lượng tử thời gian đa thức cho phân tích số nguyên và lôgarit rời rạc	nền
+gentry2008trapdoors	Gentry và cộng sự	Hàm lấy mẫu được tiền ảnh từ cửa sập trên lưới, chữ ký băm và ký, mã hóa dựa trên định danh	3
+regev2009lattices	Regev	Bài toán LWE và phép quy lượng tử từ các bài toán lưới trong trường hợp xấu nhất	nền
+lyubashevsky2012lattice	Lyubashevsky	Chữ ký lưới không cần cửa sập, dùng lấy mẫu loại bỏ; nền của Fiat--Shamir có loại bỏ	1
+micciancio2012trapdoors	Micciancio, Peikert	Cửa sập lưới dạng gadget, đơn giản và hiệu quả hơn, kèm thuật toán lấy mẫu tiền ảnh	3
+lyubashevsky2013ideal	Lyubashevsky và cộng sự	Bài toán Ring-LWE và phép quy từ các bài toán trên lưới iđêan	nền
+albrecht2015concrete	Albrecht và cộng sự	Tổng hợp thuật toán giải LWE, ước lượng độ khó cụ thể và công cụ ước lượng đi kèm	1
+langlois2015worst	Langlois, Stehlé	Định nghĩa Module-SIS, Module-LWE và phép quy từ các bài toán trên lưới môđun	nền
+peikert2016decade	Peikert	Khảo sát mười năm mật mã lưới, trọng tâm là SIS, LWE và các ứng dụng	nền
+ducas2018dilithium	Ducas và cộng sự	Bài báo gốc của Dilithium: tránh lấy mẫu Gauss, giảm kích thước khóa công khai, tối ưu NTT	1
+mosca2018cybersecurity	Mosca	Bất đẳng thức so thời gian cần giữ bí mật, thời gian chuyển đổi và thời điểm có máy lượng tử	nền
+gidney2021factor	Gidney, Ekerå	Ước lượng tài nguyên lượng tử, tính cả sửa lỗi, để phân tích số RSA 2048 bit	nền
+#G3	Biến đổi Fiat--Shamir và QROM	3-fiat-shamir-va-QROM
+fiat1986prove	Fiat, Shamir	Lược đồ định danh và chữ ký từ giao thức ba lượt; nguồn gốc của biến đổi Fiat--Shamir	nền
+goldwasser1989knowledge	Goldwasser và cộng sự	Định nghĩa hệ chứng minh tương tác và chứng minh không tiết lộ tri thức	nền
+bellare1993random	Bellare, Rogaway	Đề xuất mô hình oracle ngẫu nhiên làm phương pháp thiết kế giao thức	3
+boneh2011random	Boneh và cộng sự	Mô hình oracle ngẫu nhiên lượng tử, phản ví dụ tách khỏi ROM và phép quy không phụ thuộc lịch sử	3
+unruh2012quantum	Unruh	Định nghĩa chứng minh tri thức trước đối thủ lượng tử và kỹ thuật tua lại lượng tử	3
+unruh2017postquantum	Unruh	Điều kiện đủ để Fiat--Shamir an toàn hậu lượng tử: giao thức gốc có tính đúng đắn thống kê	3
+kiltz2018concrete	Kiltz và cộng sự	Khung quy chặt trong QROM cho chữ ký Fiat--Shamir từ giao thức định danh có khóa mất mát	3
+canetti2019fiat	Canetti và cộng sự	Fiat--Shamir với hàm băm kháng tương quan cụ thể, dựa trên giả thiết kiểu LWE	3
+chiesa2019succinct	Chiesa và cộng sự	Chứng minh cấu trúc của Micali và biến đổi BCS an toàn trong QROM	3
+don2019fiatshamir	Don và cộng sự	Phép quy tổng quát của Fiat--Shamir ba lượt trong QROM bằng kỹ thuật đo và lập trình lại	3
+liu2019revisiting	Liu, Zhandry	Điều kiện để Fiat--Shamir an toàn trước đối thủ lượng tử, áp dụng cho chữ ký lưới	3
+don2020measure	Don và cộng sự	Mở rộng đo và lập trình lại cho giao thức nhiều vòng; cận bậc hai là tối ưu với ba lượt	3
+don2022online	Don và cộng sự	Trích xuất trực tuyến trong QROM, áp dụng cho giao thức cam kết và mở	3
+aguilar2023sdith	Aguilar-Melchor và cộng sự	Nén giao thức SDitH từ năm lượt còn ba lượt để có chứng minh chặt trong QROM	3
+attema2022fiat	Attema và cộng sự	Mất mát của Fiat--Shamir nhiều vòng: tuyến tính theo số truy vấn với giao thức có tính đúng đắn đặc biệt	3
+barbosa2023fixing	Barbosa và cộng sự	Phát hiện và sửa lỗ hổng trong chứng minh của Fiat--Shamir có loại bỏ; chứng minh Dilithium bằng EasyCrypt	3
+block2023fiat	Block và cộng sự	Chứng minh Fiat--Shamir an toàn cho FRI và nhiều hệ kiểu PLONK qua tính đúng đắn theo từng vòng	3
+dao2023weak	Dao và cộng sự	Khảo sát và tấn công các cài đặt dùng biến đổi Fiat--Shamir yếu trong hệ chứng minh hiện đại	3, 4
+jackson2024evaluating	Jackson và cộng sự	Phép quy từ Module-LWE về SelfTargetMSIS trong QROM, từ đó có chứng minh mới cho Dilithium	3
+#G4	Chứng minh dựa trên lưới	4-zkp-luoi
+attema2020practical	Attema và cộng sự	Chứng minh quan hệ nhân giữa các giá trị đã cam kết trên lưới	2
+bootle2020nonpcp	Bootle và cộng sự	Lập luận hậu lượng tử có kích thước đa lôgarit không theo hướng PCP, dựa trên Ring-SIS	1
+esgin2020practical	Esgin và cộng sự	Chứng minh chính xác nghiệm tam phân của hệ tuyến tính, dùng vành phân rã hoàn toàn	2
+albrecht2022lattice	Albrecht và cộng sự	SNARK lưới kiểm chứng công khai, dựa trên họ giả thiết mới; giả thiết tri thức đi kèm đã bị phá	1
+lyubashevsky2022lnp	Lyubashevsky và cộng sự	LNP22: chứng minh trực tiếp chuẩn $\ell_2$ của nhân chứng, dùng cho phần tuyến tính của ML-DSA	1, 2
+nguyen2022thesis	Nguyen (luận án)	Trình bày đầy đủ Lantern và lịch sử các hệ chứng minh lưới có kích thước tuyến tính	1, 2
+beullens2023labrador	Beullens, Seiler	LaBRADOR: chứng minh gọn cho R1CS từ Module-SIS bằng đệ quy; bản gốc không có tính ZK	1, 2
+aardal2024falcon	Aardal và cộng sự	Gộp chữ ký Falcon bằng LaBRADOR, kèm phân tích tri thức cho bản không tương tác	1, 3
+albrecht2024slap	Albrecht và cộng sự	SLAP: cam kết đa thức trên lưới, kích thước đa lôgarit, giả thiết chuẩn trong ROM	1
+boneh2024latticefold	Boneh, Chen	LatticeFold: giao thức gập đầu tiên trên lưới, dựa trên Module-SIS	1
+debris2024quantum	Debris-Alazard và cộng sự	Thuật toán lượng tử lấy mẫu LWE không biết nghiệm, làm mất cơ sở của giả thiết tri thức cho SNARK lưới	1
+lyubashevsky2024lazer	Lyubashevsky và cộng sự	Thư viện LaZer: LNP22 và LaBRADOR bằng C với giao diện Python, có ví dụ chứng chỉ ẩn danh	1, 2, 4
+nguyen2024greyhound	Nguyen, Seiler	Greyhound: cam kết đa thức trên lưới với bên xác minh dưới tuyến tính, ghép với LaBRADOR	1
+boneh2025latticefoldplus	Boneh, Chen	LatticeFold+: chứng minh khoảng thuần đại số và cam kết kép, giảm chi phí so với LatticeFold	1
+slides-latticefold-chen	Chen, Boneh (slide)	Bài trình bày LatticeFold, nêu bản cập nhật cho CCS và các việc còn mở	1	6
+#G5	Chứng minh dựa trên hàm băm và SNARK	5-zkp-ham-bam-va-snark
+kate2010constant	Kate và cộng sự	Cam kết đa thức kích thước hằng dựa trên ghép cặp	nền
+bensasson2016interactive	Ben-Sasson và cộng sự	Mô hình IOP và phép biến đổi thành chứng minh không tương tác trong ROM	1
+groth2016size	Groth	SNARK ghép cặp với bằng chứng chỉ gồm ba phần tử nhóm; không hậu lượng tử	nền
+ames2017ligero	Ames và cộng sự	Ligero: lập luận ZK dưới tuyến tính từ mã Reed--Solomon xen kẽ, chỉ cần hàm băm	1, 2
+ben2018fast	Ben-Sasson và cộng sự	FRI: kiểm tính gần với mã Reed--Solomon, bên chứng minh tuyến tính	1
+bensasson2018stark	Ben-Sasson và cộng sự	STARK: hệ ZK minh bạch, bên xác minh nhanh hơn hàm mũ so với phép tính	1, 2
+bunz2018bulletproofs	Bünz và cộng sự	Chứng minh khoảng kích thước lôgarit, không cần thiết lập tin cậy; dựa trên lôgarit rời rạc	nền
+bensasson2019aurora	Ben-Sasson và cộng sự	Aurora: zkSNARK minh bạch cho R1CS và thư viện libiop	1
+gabizon2019plonk	Gabizon và cộng sự	PLONK: SNARK với thiết lập phổ quát, cập nhật được, dùng lập luận hoán vị	nền
+bensasson2020deepfri	Ben-Sasson và cộng sự	DEEP-FRI: lấy mẫu ngoài miền để tăng tính đúng đắn của FRI	1
+bensasson2020proximity	Ben-Sasson và cộng sự	Định lý khoảng hở về độ gần cho mã Reed--Solomon tới bán kính Johnson	1, 3
+gabizon2020plookup	Gabizon, Williamson	Plookup: kiểm giá trị của đa thức đã cam kết nằm trong một bảng	2
+grassi2021poseidon	Grassi và cộng sự	Hàm băm Poseidon có biểu diễn đại số gọn trong hệ chứng minh	2	3
+habock2022logup	Haböck	LogUp: tra bảng bằng đạo hàm lôgarit, giảm số oracle khi nhiều cột tra chung một bảng	2
+thaler2022proofs	Thaler (sách)	Giáo trình về chứng minh tương tác, IOP, SNARK và tính không tiết lộ tri thức	nền
+diamond2023binius	Diamond, Posen	Binius: SNARK trên tháp trường nhị phân, có biểu diễn Keccak hiệu quả	1, 2
+golovnev2023brakedown	Golovnev và cộng sự	Brakedown: SNARK có bên chứng minh tuyến tính, không phụ thuộc trường	1
+setty2023ccs	Setty và cộng sự	CCS: hệ ràng buộc tổng quát hóa R1CS, Plonkish và AIR	2
+ernstberger2024zkbench	Ernstberger và cộng sự	zk-Bench: khung đo và ước lượng hiệu năng cho thư viện số học và công cụ SNARK	1
+setty2024lasso	Setty và cộng sự	Lasso: tra bảng rất lớn có cấu trúc mà không cần cam kết bảng	2
+zeilberger2024basefold	Zeilberger và cộng sự	BaseFold: cam kết đa thức nhiều biến từ mã gập được, dùng trên mọi trường đủ lớn	1
+arnon2025whir	Arnon và cộng sự	WHIR: kiểm tính gần cho mã Reed--Solomon có ràng buộc, ít truy vấn, xác minh nhanh	1
+crites2025proximity	Crites, Stewart	Bác các giả thuyết về khoảng hở độ gần tới dung lượng dùng trong FRI, DEEP-FRI và WHIR	1, 3
+feneuil2025smallwood	Feneuil, Rivain	SmallWood: cam kết đa thức và lập luận ZK cho nhân chứng nhỏ, có áp dụng cho bài toán lưới	1, 2
+krachun2026failure	Krachun và cộng sự	Phản ví dụ đơn giản cho khoảng hở độ gần gần dung lượng, trên nhóm con nhân của trường nguyên tố	1, 3
+#G6	MPC-in-the-head và VOLE-in-the-head	6-mpc-vole-in-the-head
+giacomelli2016zkboo	Giacomelli và cộng sự	ZKBoo: hiện thực MPC-in-the-head cho mạch Boole bằng phân rã ba nhánh	1
+chase2017picnic	Chase và cộng sự	Chữ ký hậu lượng tử chỉ từ nguyên thủy đối xứng (Fish, Picnic) và ZKB++	1, 3
+katz2018improved	Katz và cộng sự	KKW: MPC-in-the-head với tiền xử lý, rút ngắn bằng chứng và cho phép pha ngoại tuyến	1, 4
+escudero2020edabits	Escudero và cộng sự	edaBits: chuyển đổi hiệu quả giữa miền số học và miền nhị phân trong tính toán nhiều bên	2
+yang2021quicksilver	Yang và cộng sự	QuickSilver: chứng minh từ VOLE với một phần tử trường cho mỗi cổng nhân	1, 2
+baum2023sok	Baum và cộng sự	Hệ thống hóa các giao thức ZK dựa trên VOLE	1
+baum2023faest	Baum và cộng sự	VOLE-in-the-head: chuyển giao thức VOLE thành kiểm chứng công khai; chữ ký FAEST	1, 3
+zhang2024loquat	Zhang và cộng sự	Loquat: chữ ký thân thiện SNARK dựa trên hàm giả ngẫu nhiên Legendre	1, 3
+baum2026edabite	Baum, Beckmann	edaBitE và chữ ký mù che giấu bên cấp từ ML-DSA không sửa đổi, dùng VOLEitH	1, 2, 3
+baum2026mayo	Baum và cộng sự	PoMFRIT: chữ ký mù từ MAYO và VOLEitH, có kỹ thuật chứng minh Keccak bậc cao	2, 3
+feneuil2025capss	Feneuil, Rivain	CAPSS: khung dựng chữ ký thân thiện SNARK từ hoán vị hướng số học và SmallWood	3, 4
+#G7	Chứng chỉ ẩn danh và định danh	7-chung-chi-an-danh
+camenisch2001efficient	Camenisch, Lysyanskaya	Hệ chứng chỉ ẩn danh thực dụng đầu tiên cho phép trình diện nhiều lần không liên kết	3
+camenisch2002signature	Camenisch, Lysyanskaya	Chữ ký có giao thức cấp trên cam kết và chứng minh tri thức chữ ký, giả thiết RSA mạnh	3
+camenisch2002dynamic	Camenisch, Lysyanskaya	Bộ tích lũy động và thu hồi chứng chỉ ẩn danh	3
+brickell2004direct	Brickell và cộng sự	DAA: chứng thực ẩn danh cho mô-đun TPM, có biệt danh và phát hiện khóa đã lộ	3
+camenisch2004signature	Camenisch, Lysyanskaya	Chữ ký và chứng chỉ ẩn danh từ ánh xạ song tuyến dưới giả thiết LRSW	3
+camenisch2009accumulator	Camenisch và cộng sự	Bộ tích lũy từ ánh xạ song tuyến, giảm chi phí cập nhật nhân chứng khi thu hồi	3
+libert2016signature	Libert và cộng sự	Chữ ký lưới có giao thức hiệu quả và chữ ký nhóm động đầu tiên trên lưới	3
+davidson2018privacy	Davidson và cộng sự	Privacy Pass: thẻ ẩn danh dùng một lần để vượt thử thách trên mạng	3
+chen2019framework	Chen và cộng sự	Khung DAA dựa trên lưới, chứng minh trong mô hình khả hợp phổ quát	3
+sonnino2019coconut	Sonnino và cộng sự	Coconut: chứng chỉ tiết lộ chọn lọc với nhiều bên cấp theo ngưỡng	3
+bootle2023blns	Bootle và cộng sự	BLNS: khung chứng chỉ ẩn danh từ lưới dựa trên họ giả thiết ISIS$_f$	3
+jeudy2023lattice	Jeudy và cộng sự	Chữ ký lưới có giao thức hiệu quả, rút gọn mạnh so với công trình năm 2016	3
+lai2023commit	Lai và cộng sự	Chữ ký chuyển được cam kết, khung mô-đun cho chứng chỉ ẩn danh từ lưới có biệt danh	3
+libert2023zero	Libert và cộng sự	Chứng minh thành viên trong bộ tích lũy cây Merkle trên lưới bằng giao thức kiểu Stern	3
+policharla2023zkdilithium	Policharla và cộng sự	zkDilithium: sửa Dilithium cho thân thiện STARK, dựng thẻ ẩn danh hậu lượng tử	1, 2, 3
+rosenberg2023zkcreds	Rosenberg và cộng sự	zk-creds: chứng chỉ ẩn danh từ giấy tờ sẵn có, bên cấp chỉ công bố danh sách cam kết	3
+tessaro2023bbs	Tessaro, Zhu	Chứng minh an toàn cho bản BBS ngắn và rút ngắn chứng minh tri thức chữ ký	3
+argo2024practical	Argo và cộng sự	Chứng chỉ ẩn danh từ lưới dưới giả thiết chuẩn, có cài đặt; mốc so sánh chính của sách	3
+baldimtsi2024zklogin	Baldimtsi và cộng sự	zkLogin: dùng token OpenID để xác thực giao dịch bằng SNARK, đã triển khai	3, 4
+baum2024feedback	Baum và cộng sự	Góp ý của các nhà mật mã về ARF: chữ ký trên băm có muối không đạt tính không liên kết	3
+chen2024cosnizk	Chen và cộng sự	CoSNIZK: chia việc chứng minh giữa thiết bị yếu và máy chủ quản, áp dụng cho DAA lưới	3, 4
+frigo2024ecdsa	Frigo, shelat	Longfellow: chứng chỉ ẩn danh từ ECDSA và mdoc sẵn có, không đổi hạ tầng bên cấp	3, 4
+jeudy2025epid	Jeudy, Sanders	EPID trên lưới với thu hồi phi tập trung, đưa phần lớn phép kiểm ra ngoài chứng minh ZK	3
+margaria2025implementation	Margaria và cộng sự	Cài đặt mã nguồn mở của BLNS theo mô hình chứng chỉ kiểm chứng được	3, 4
+slamanig2025privacy	Slamanig	Khảo sát xác thực bảo vệ riêng tư: lý thuyết, triển khai và rào cản, ví dụ ví EUDI	3
+abouhaidar2026nowhere	Abou Haidar và cộng sự	Nowhere Man: gắn thiết bị ML-DSA cho chứng chỉ ẩn danh bằng cách tách phép xác minh thành hai phần	2, 3, 4
+dragone2026rerandomize	Dragone và cộng sự	Gắn thiết bị bằng tái ngẫu nhiên hóa khóa ML-DSA; so sánh nhiều hệ trên cùng máy	1, 3, 4
+feneuil2026mldsa	Feneuil và cộng sự	SmallWood+: chứng minh chữ ký ML-DSA, chữ ký mù và trình diện mdoc có gắn thiết bị	1, 2, 3
+friedrichs2026devicebound	Friedrichs và cộng sự	Khung định nghĩa chứng chỉ gắn thiết bị với bốn bậc riêng tư, ba cấu trúc trên BBS	3
+kaviani2026vega	Kaviani, Setty	Vega: chứng minh độ trễ thấp trên giấy tờ sẵn có, không cần thiết lập tin cậy; không hậu lượng tử	3, 4
+kemmoe2026accumulator	Kemmoe và cộng sự	Bộ tích lũy động trên lưới cho thu hồi, ghép với chứng chỉ trong thư viện LaZer	3
+nguyen2025tight	Nguyen, Siemer	Phép quy chặt giữa bản tương tác và không tương tác của ISIS$_f$ tổng quát	3
+sharp2026enriching	Sharp và cộng sự	Mirage và GordieHowe: chứng minh chữ ký ML-DSA, Falcon; chỉ ra rò rỉ khi công bố $\mathbf{w}_1$	1, 2, 3
+slides-longfellow-rwc2025	Frigo, shelat (slide)	Bài trình bày Longfellow: ràng buộc bộ nhớ, kích thước mã và yêu cầu không có thiết lập tin cậy	3, 4
+slides-lehmann-privcrypt	Lehmann (slide)	Trạng thái ví EUDI và bài toán hai chữ ký của bên cấp và phần tử an toàn	3
+#G8	Cài đặt	8-cai-dat
+reparaz2017dudect	Reparaz và cộng sự	dudect: phát hiện mã chạy không hằng thời gian bằng phép đo và kiểm định thống kê	4
+becker2022neon	Becker và cộng sự	NTT trên lệnh Neon của Armv8-A cho Dilithium, Kyber và Saber	4
+#G9	Chuẩn và nguồn web	web
+rfc9881	RFC 9881	Quy ước dùng ML-DSA trong chứng thư X.509 và danh sách thu hồi	3
+rfc9882	RFC 9882	Quy ước dùng ML-DSA trong cú pháp thông điệp mật mã CMS	3
+rfc9901	RFC 9901	SD-JWT: tiết lộ chọn lọc từng phần tử của một JSON Web Token đã ký	3
+rfc10100	RFC 10100	Danh sách trạng thái cho JWT, SD-JWT, CWT và mdoc	3
+draft-bbs-signatures	Bản nháp BBS (CFRG)	Đặc tả chữ ký BBS và chứng minh tri thức có tiết lộ chọn lọc	3
+draft-longfellow	Bản nháp Longfellow (CFRG)	Đặc tả lập luận ZK kết hợp Ligero với giao thức kiểm tổng	3, 4
+draft-libzk	Bản nháp libzk	Bản nháp cá nhân trước đó của Longfellow, cùng phần tóm tắt với bản của CFRG	4	8
+w3c-vcdm2	W3C VCDM 2.0	Mô hình dữ liệu cho chứng chỉ kiểm chứng được và hệ ba bên	3
+w3c-bitstring-status-list	W3C Bitstring Status List	Công bố trạng thái đình chỉ, thu hồi của chứng chỉ bằng dãy bit	3
+eip8051	EIP-8051 (dự thảo)	Hợp đồng tiền biên dịch xác minh ML-DSA-65 và ML-DSA-87 trên Ethereum	1
+eudi-arf	EUDI ARF	Kiến trúc và khung tham chiếu của ví định danh châu Âu	3
+cloudflare2025pqac	Cloudflare (2025)	Bài blog giới thiệu chứng chỉ ẩn danh và nhu cầu bản hậu lượng tử	3	10
+cloudflare2026volemole	Cloudflare (2026)	Bài blog về thư viện vole-mole và quyền riêng tư web hậu lượng tử	3, 4
+volemole-readme	vole-mole README	Mô tả thư viện: ba giao thức từ UOV và VOLEitH, kèm cảnh báo chưa kiểm định	4	10
+volemole-pr49	vole-mole PR 49 (nháp)	Nguyên mẫu mạch chứng minh chữ ký ML-DSA-44 trong VOLEitH, có số đo	1, 2
+ivezic2026ir8547	Ivezic	Bài tóm tắt thay đổi của IR 8547 so với bản dự thảo (nguồn thứ cấp)	nền
+vn-vietnamnet-tcvn-pqc	VietNamNet (báo chí)	Tin về ba dự thảo TCVN mật mã hậu lượng tử	3
+vn-tapchitoaan-luat43	Tạp chí Tòa án (báo chí)	Bài giới thiệu Luật Định danh và xác thực điện tử số 43/2026/QH16	3

@@ -1,0 +1,65 @@
+SỐ MINH HỌA CHƯƠNG 2 (tự tính)
+
+1. VÀNH THU NHỎ R_17 = Z_17[X]/(X^4+1); đa thức ghi theo hệ số (X^0, X^1, X^2, X^3)
+  a = [3, 14, 5, 9]  s1 = [1, 0, -1, 1]  s2 = [0, 1, 1, -1]
+  a*s1 mod 17 = [11, 1, 10, 15]  t = a*s1 + s2 = [11, 2, 11, 14]
+  ma trận nhân với a (cột j là X^j * a):
+    [3, 8, 12, 3]
+    [14, 3, 8, 12]
+    [5, 14, 3, 8]
+    [9, 5, 14, 3]
+  số cặp (s1, s2) hệ số trong {-1,0,1} thỏa a*s1 + s2 = t: 1 trên 6561 cặp; [((1, 0, -1, 1), (0, 1, 1, -1))]
+
+2. NTT THU NHỎ: 2 có bậc 8 modulo 17 (2^4 = -1); các nghiệm của X^4+1: [2, 8, 15, 9]
+  NTT(a) = [4, 11, 8, 6]  NTT(s1) = [5, 7, 6, 3]
+  tích từng điểm = [3, 9, 14, 1]  NTT(a*s1) = [3, 9, 14, 1]
+
+3. CHỮ KÝ THU NHỎ: gamma1 = 4, gamma2 = 4, eta = 1, tau = 1, beta = 1; m = (q-1)/(2 gamma2) = 2
+  số lần thử tới khi nhận: 8
+  y=[3, 3, -3, -3] w=[5, 8, 7, 8] w1=[1, 1, 1, 1] c=[-1, 0, 0, 0] cs1=[-1, 0, 1, -1] z=[2, 3, -2, -4] r0=[-3, 1, 0, -1] (z đạt, r0 đạt)=(False, False)
+  y=[-1, 1, 0, 1] w=[8, 1, 0, 16] w1=[1, 0, 0, 0] c=[0, 1, 0, 0] cs1=[-1, 1, 0, -1] z=[-2, 2, 0, 0] r0=[-1, 1, -1, -2] (z đạt, r0 đạt)=(True, True)
+  xác minh: a*z - c*t = [7, 1, 16, 15]  HighBits = [1, 0, 0, 0]  băm lại = [0, 1, 0, 0]  khớp c: True
+  duyệt mọi y (7^4 = 2401): 625 giá trị y qua phép thử z; số z khác nhau 625; mỗi z xuất hiện {1} lần
+  tỉ lệ nhận của phép thử z = (5/7)^4 = 0.2603; phép thử r0 (giả định đều) (5/8)^4 = 0.1526; số vòng kỳ vọng 25.2
+
+4. ĐẠI LƯỢNG DẪN XUẤT CỦA ML-DSA (từ Bảng 1 FIPS 204 tr. 25)
+  44: beta=78 gamma1=131072 gamma2=95232 gamma1-beta=130994 2gamma2=190464 m=44 | c~=32 z=2304 h=84 tổng=2420 byte, z chiếm 95.2% | khóa = 32 + 1280 = 1312; A mở rộng 11776 byte | P(z qua)=0.544 P(r0 qua)=0.432 vòng=4.25 | log2|B_tau|=192.8
+  65: beta=196 gamma1=524288 gamma2=261888 gamma1-beta=524092 2gamma2=523776 m=16 | c~=48 z=3200 h=61 tổng=3309 byte, z chiếm 96.7% | khóa = 32 + 1920 = 1952; A mở rộng 22080 byte | P(z qua)=0.620 P(r0 qua)=0.317 vòng=5.09 | log2|B_tau|=225.3
+  87: beta=120 gamma1=524288 gamma2=261888 gamma1-beta=524168 2gamma2=523776 m=16 | c~=64 z=4480 h=83 tổng=4627 byte, z chiếm 96.8% | khóa = 32 + 2560 = 2592; A mở rộng 41216 byte | P(z qua)=0.664 P(r0 qua)=0.391 vòng=3.85 | log2|B_tau|=257.0
+  t đủ 23 bit: khóa ML-DSA-44 sẽ dài 2976 byte; bỏ 13 bit còn 10 bit mỗi hệ số
+
+5. DECOMPOSE VÀ USEHINT, ML-DSA-44 (2 gamma2 = 190464, m = 44)
+  r=285600: (r1, r0)=(1, 95136), UseHint(0)=1, UseHint(1)=2
+  r=285800: (r1, r0)=(2, -95128), UseHint(0)=2, UseHint(1)=1
+  r=8380000: (r1, r0)=(0, -417), UseHint(0)=0, UseHint(1)=43
+  cặp r=285600 và r+300=285900: phần cao 1 2
+
+6. CHỨNG THƯ MẪU CỦA RFC 9881 (Phụ lục C.3): chạy ML-DSA.Verify đầy đủ trên TBSCertificate
+  ML-DSA-44: chứng thư 3992 byte, TBSCertificate 1550 byte (khóa 1312, phần còn lại 238), chữ ký 2420 byte; hợp lệ=True; sửa 1 bit thông điệp: False
+     số bit 1 của hint 67/80; max|z| = 130779 < 130994; SampleInBall đọc 49 byte; ExpandA đọc nhiều nhất 771 byte mỗi đa thức
+     Keccak: {'A': 80, 'tr': 10, 'mu': 12, 'c': 1, 'cuoi': 7}; khóa ẩn 110, khóa lộ 20
+  ML-DSA-65: chứng thư 5521 byte, TBSCertificate 2190 byte (khóa 1952, phần còn lại 238), chữ ký 3309 byte; hợp lệ=True; sửa 1 bit thông điệp: False
+     số bit 1 của hint 32/55; max|z| = 523837 < 524092; SampleInBall đọc 58 byte; ExpandA đọc nhiều nhất 774 byte mỗi đa thức
+     Keccak: {'A': 150, 'tr': 15, 'mu': 17, 'c': 1, 'cuoi': 7}; khóa ẩn 190, khóa lộ 25
+  ML-DSA-87: chứng thư 7479 byte, TBSCertificate 2830 byte (khóa 2592, phần còn lại 238), chữ ký 4627 byte; hợp lệ=True; sửa 1 bit thông điệp: False
+     số bit 1 của hint 44/75; max|z| = 524023 < 524168; SampleInBall đọc 78 byte; ExpandA đọc nhiều nhất 774 byte mỗi đa thức
+     Keccak: {'A': 280, 'tr': 20, 'mu': 22, 'c': 1, 'cuoi': 9}; khóa ẩn 332, khóa lộ 32
+
+7. MẠCH KÍCH THƯỚC CỐ ĐỊNH THEO GIỚI HẠN VÒNG LẶP Ở PHỤ LỤC C CỦA FIPS 204 (tr. 62): 894 byte mỗi đa thức, 221 byte SampleInBall; |M| = 32
+  44: mỗi đa thức 6 khối, ExpandA 96; SampleInBall 2; tổng khóa ẩn 116 (đường chạy thường 99); khóa lộ 10 (thường 9)
+  65: mỗi đa thức 6 khối, ExpandA 180; SampleInBall 2; tổng khóa ẩn 205 (đường chạy thường 174); khóa lộ 10 (thường 9)
+  87: mỗi đa thức 6 khối, ExpandA 336; SampleInBall 2; tổng khóa ẩn 368 (đường chạy thường 311); khóa lộ 12 (thường 11)
+  Mã hóa bên cấp công khai, thông điệp TBS và thiết bị ký nonce 32 byte bằng ML-DSA-44 có khóa ẩn:
+    |M| = 500: chữ ký bên cấp 13, chữ ký thiết bị 99, tổng 112, phần thiết bị 88%
+    |M| = 1500: chữ ký bên cấp 20, chữ ký thiết bị 99, tổng 119, phần thiết bị 83%
+    |M| = 4000: chữ ký bên cấp 38, chữ ký thiết bị 99, tổng 137, phần thiết bị 72%
+
+8. WOTS+ VỚI w = 16: ví dụ hai chữ số
+  chữ số [7, 12] số bước khi xác minh [8, 3] tổng kiểm 11
+  nếu tăng chữ số 7 lên 9 thì tổng kiểm giảm từ 11 xuống 9
+  SLH-DSA-128s: len=35; chữ ký = (1 + 182 + 63 + 245)*16 = 7856 byte; phần FORS 2912, siêu cây 4928
+     hoán vị trung bình: FORS 185, H_msg 1, WOTS+ 1870, đường dẫn cây 63, nén khóa WOTS+ 35; tổng 2154; WOTS+ chiếm 87%
+     mạch cố định 15 bước: 3675 lần F của WOTS+
+  SLH-DSA-128f: len=35; chữ ký = (1 + 231 + 66 + 770)*16 = 17088 byte; phần FORS 3696, siêu cây 13376
+     hoán vị trung bình: FORS 236, H_msg 1, WOTS+ 5876, đường dẫn cây 66, nén khóa WOTS+ 110; tổng 6289; WOTS+ chiếm 93%
+     mạch cố định 15 bước: 11550 lần F của WOTS+

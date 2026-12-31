@@ -1,0 +1,76 @@
+1. Grover mot truy van tren 4 cam ket, 1 cam ket thuan loi
+  bien do sau 1 truy van: [0.0, 0.0, 1.0, 0.0] -> xac suat 1.0
+  co dien, 1 truy van roi doan: 1/4 + 3/4*1/3 = 0.5
+  neu do thanh ghi truy van truoc khi truy van: xac suat con 0.25
+
+2. Schnorr do choi, |C| = 11: ti le cam ket thuan loi 1/11
+  Q=0: co dien 1-(10/11)^(Q+1) = 0.091; Grover sin^2((2Q+1)theta) = 0.091
+  Q=1: co dien 1-(10/11)^(Q+1) = 0.174; Grover sin^2((2Q+1)theta) = 0.632
+  Q=2: co dien 1-(10/11)^(Q+1) = 0.249; Grover sin^2((2Q+1)theta) = 0.998
+  Q=3: co dien 1-(10/11)^(Q+1) = 0.317; Grover sin^2((2Q+1)theta) = 0.706
+
+3. Do va lap trinh lai
+  Q=1: moi truy van 2/3, dau ra 1/3, he so 1/9
+  Q=3: moi truy van 2/7, dau ra 1/7, he so 1/49
+  Q=10: moi truy van 2/21, dau ra 1/21, he so 1/441
+
+   Mat mat nhieu vong, log2[(2Q+mu+1)^(2mu)/mu!] voi Q = 2^64
+   mu=1: 130.0 bit; ROM tong quat Q^mu: 64 bit
+   mu=2: 259.0 bit; ROM tong quat Q^mu: 128 bit
+   mu=3: 387.4 bit; ROM tong quat Q^mu: 192 bit
+   mu=4: 515.4 bit; ROM tong quat Q^mu: 256 bit
+   epsilon can co de xac suat sau bien doi <= 2^-64 (Q = 2^64):
+   ROM tuyen tinh: 128; QROM Q^2: 192; (2Q+1)^2: 194.0
+   QROM mu=2: 323.0
+   QROM mu=3: 451.4
+   QROM mu=4: 579.4
+   do dai bam: ROM Q^2/2^l -> 192 ; QROM Q^3/2^l -> 256
+
+4. Lap tuan tu 4 vong, moi vong 1/2^32
+   tuong tac: 2^-128; co dien ~ 4*2^32 = 2^34 truy van; Grover: 4*(pi/4)*2^16 = 2^17.65
+
+5. Uoc luong ROM -> QROM cho he bam: rho = 1/4, ban kinh Johnson
+   bit moi lan truy van: 1.0 ; 128 -> 128.0 ; 192 -> 192.0
+   ti so so truy van 1.5, do dai bam 256/192 = 1.333, tich = 2.00
+
+6. Ti so QROM/ROM tu so do da cong bo
+   [SG26] kich thuoc: 218.6 -> 562.4, x2.57
+   [SG26] thoi gian chung minh: 62.0 -> 146.8, x2.37
+   [SG26] xac minh: 31.9 -> 72.1, x2.26
+   mdoc kich thuoc: 458.3 -> 1043.3, x2.28
+   mdoc chung minh: 473.7 -> 921.7, x1.95
+   mdoc xac minh: 247.0 -> 486.3, x1.97
+   GordieHowe 44 ban dia KiB: 161.0 -> 428.2, x2.66
+   44 mo phong: 213.6 -> 548.5, x2.57
+   65 ban dia: 166.2 -> 439.6, x2.65
+   65 mo phong: 230.4 -> 579.1, x2.51
+   87 ban dia: 176.8 -> 457.7, x2.59
+   87 mo phong: 250.8 -> 604.4, x2.41
+   213.6 KiB = 218.7 KB; 548.5 KiB = 561.7 KB (1 KB = 1000 byte)
+
+7. Biet danh khong duoc bam (nhom cap 11 trong Z_23^*)
+   biet danh dung N = 3^7 = 2
+   a1 = 16  a2 = 9  z = 3  w' = 4  N' = 12
+   kiem 1: 2^z = 8 ; a1 h^e = 8
+   kiem 2: 3^z = 4 ; a2 N'^e = 4
+   so biet danh hop le khi r' chay 0..10: 11
+
+8. Tua lai: xac suat thanh cong eps -> eps^2 (co dien), eps^3 (luong tu); FAEST va SDitH
+   eps=2^-10: 2^-20, 2^-30
+   eps=2^-20: 2^-40, 2^-60
+   eps=2^-40: 2^-80, 2^-120
+   can Don 2022: 34 l q/2^(n/2) + 2365 q^3/2^n, l = 2^10, q = 2^64
+   n=256: 2^-48.9, 2^-52.8
+   n=384: 2^-112.9, 2^-180.8
+   n=512: 2^-176.9, 2^-308.8
+   Jackson eps^2/(64 Q^4), eps=1, Q=2^64: 2^-262
+
+9. Nghiem bai tap
+   Q=5: 2/11, 1/11, 1/121; (2Q+mu+1)^(2mu)/mu! mu=2,Q=5: 14280.5
+   r'=6: a2 = 16 w' = 10 N' = 8 True
+
+10. Doc muc an toan cua [SG26]
+   ROM 2^-114: Q ~ 2^114; QROM 2^-236: Q ~ 2^118; tham so ROM truoc doi thu luong tu: 2^57
+   Barbosa Hinh 8, chenh ROM -> QROM (bit): 148 144 487 722
+   Bai tap 1b: 8 cam ket, Grover 1 va 2 truy van: [0.7812, 0.9453]
+   ROM tong quat Q^mu, dich 2^-64: mu=2,3,4 -> [192, 256, 320]

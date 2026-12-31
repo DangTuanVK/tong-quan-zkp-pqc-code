@@ -1,0 +1,30 @@
+SỐ MINH HỌA CHƯƠNG 1 (tự tính, giả định ghi kèm)
+
+1. VỊ TỪ ĐỦ 18 TUỔI: ngày mã hóa số nguyên NNNNTTNN, kiểm d + 180000 <= t
+  d=20070315 d+180000=20250315 t=20261231 -> True
+  d=20081231 d+180000=20261231 t=20261231 -> True
+  d=20090102 d+180000=20270102 t=20261231 -> False
+
+2. BĂM CÓ MUỐI: h_i = SHA-256(r_i || a_i), muối 16 byte
+  h_1 = 64e40bc29300ce7d ... (muối minh họa cố định)
+  h_2 = bbed47b1c6a1895c ... (muối minh họa cố định)
+  h_3 = c5e4fae0d0636a54 ... (muối minh họa cố định)
+  h_4 = 2f2413f60ebc80c9 ... (muối minh họa cố định)
+  Băm không muối của ngày sinh: số ngày trong 100 năm = 36525
+
+3. TẬP ẨN DANH: N người phân bố đều, lộ ngày sinh (100 năm), giới tính, một trong G đơn vị cư trú
+  N=100000000 G=1: trung bình 1368.9 người mỗi tổ hợp
+  N=100000000 G=1000: trung bình 1.4 người mỗi tổ hợp
+
+4. CẤP LÔ: mỗi lần trình diện dùng một chứng chỉ; chữ ký ML-DSA-44 2420 byte, khóa thiết bị 1312 byte (FIPS 204 tr. 26)
+  3 lần/tuần: 156 chứng chỉ/năm; chữ ký 377520 byte; chữ ký + khóa thiết bị 582192 byte
+  10 lần/tuần: 520 chứng chỉ/năm; chữ ký 1258400 byte; chữ ký + khóa thiết bị 1940640 byte
+
+5. BẤT ĐẲNG THỨC MOSCA x + y > z (năm, giả định minh họa)
+  TLS chở hồ sơ y tế: x=20 y=5 x+y=25; z=8: có vấn đề, z=12: có vấn đề, z=20: có vấn đề
+  chữ ký trên chứng chỉ hạn 1 năm: x=1 y=9 x+y=10; z=8: có vấn đề, z=12: chưa, z=20: chưa
+  bản trình diện chứa thuộc tính: x=30 y=9 x+y=39; z=8: có vấn đề, z=12: có vấn đề, z=20: có vấn đề
+
+6. TỈ SỐ KÍCH THƯỚC so với chữ ký ML-DSA-44 2420 byte (1 KB = 1000 byte)
+  PoK 86,5 KB: 35.7 lần
+  mdoc 199,7 KB: 82.5 lần

@@ -1,0 +1,50 @@
+1. Khoa: b1 = [11, 2, 11, 14] (trung t cua Vi du 2.2)  b2 = [6, 8, 5, 2]
+
+2. Ky m = [1, 1, 0, 1] nhan tau = 3  u + d m = [0, 11, 8, 6]
+ p = [1, 0, 1, 0]  p' = [-1, 1, 0, 0]  w = [1, 13, 0, 0]
+ z0 = [1, 0, 0, 0]  z1 = [0, -1, 0, 0] 
+ v1 = [1, 0, -1, 1]  v2 = [-1, 1, 1, 0]  ||v||^2 = 8  kiem: True
+
+3. Cap mu: c = d m + a e + e'
+ e = [0, 1, 0, 0]  e' = [1, 0, 0, -1]  c = [3, 13, 9, 6]  nhan 5, w = [8, 0, 7, 7]
+ ben cap gui [[-2, 4, 2, -1], [6, 2, -2, 1], [0, 0, -1, -1], [2, 0, 2, 2]] 
+ vi luu [[-2, 3, 2, -1], [5, 2, -2, 2], [0, 0, -1, -1], [2, 0, 2, 2]]  ||.||^2 = 69  kiem voi u + d m: True
+
+4. Khong co nhieu p: v1 = r1 z0 + r2 z1, hai chu ky du de giai R
+ z cua hai chu ky: ([0, -2, 1, 2], [0, 0, -1, 0]) ([2, 0, 0, 0], [1, 1, -2, -2])  dinh thuc [13, 4, 5, 7] kha nghich: True
+ r1 khoi phuc = [1, 0, -1, 1]  dung: True
+
+5. f(x) = b*bin(x) co tinh cong: bin(5)+bin(2)=bin(7)
+ f(5) = [12, 5, 9, 8] (11, [1, 2, -2, 0], [0, 1, -1, 0]) 
+ f(2) = [7, 2, 15, 7] (8, [0, 1, 0, 0], [-1, -1, 1, 2]) 
+ tong: ([1, 3, -2, 0], [-1, 0, 0, 2]) chuan^2 19  la nghich anh cua f(7) = [2, 7, 7, 15] : True ; ngan nhat cua f(7): (11, [-3, 1, 0, 1], [0, 0, 0, 0])
+ so cap (x,y) 4 bit khong nho: 81 /256 = 0.31640625 = (3/4)^4 = 0.31640625
+ (3/4)^32 = 2^-13.3
+ (3/4)^64 = 2^-26.6
+ (3/4)^512 = 2^-212.5
+ binh phuong chuan ngan nhat cua 15 nghich anh: {1: 8, 2: 8, 3: 10, 4: 8, 5: 11, 6: 10, 7: 11, 8: 8, 9: 8, 10: 11, 11: 12, 12: 10, 13: 15, 14: 11, 15: 13} max 15
+
+6. Doi cua sap tung phan (Argo): d=4, k=5
+ 2(d+kd) = 48  2d+k(d+1) = 33  ti le 0.688
+ do dai s la 33 da thuc bac 256 = 8448 he so
+
+7. Do doc theo |SRL| (Jeudy-Sanders, Bang 6.1)
+  10 -> 100: 5.309 KB/muc
+  100 -> 500: 5.314 KB/muc
+  500 -> 1000: 5.316 KB/muc
+  1000 -> 10000: 5.322 KB/muc
+  10000 -> 100000: 5.328 KB/muc
+  phan co dinh ~ 118.4 KB; muc de bang phan co dinh: 22.3
+  x 5000 muc: 26.7 MB (10^3 KB)
+
+8. Ti so
+  Argo cu / JRS23 724: 9.10
+  BLNS 243/79.58: 3.05
+  62/79.58: 0.78
+  BLNS 473/243 cap/trinh dien: 1.95
+  chung chi Argo / chu ky: 11.69
+  BBF 5432.95/171.51: 31.68
+  14.72 MB nhan chung / 50 KB = 294
+  Margaria: tong cap 773.41 ; trinh dien 699.2
+  Argo: tong cap 379.11 ; trinh dien 501.73
+  Argo du phong 128+38 = 166 , 128+41 = 169
