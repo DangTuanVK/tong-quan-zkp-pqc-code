@@ -12,12 +12,12 @@ spec-sphincsplus	SPHINCS+ v3.1	Đặc tả SPHINCS+ với hàm băm có tham s�
 faest-spec-v2	FAEST v2.0	Đặc tả chữ ký dựa trên AES và VOLE-in-the-head, có phần chứng minh an toàn chi tiết	1, 3
 vn-luat-can-cuoc-vbhn189-2026	Luật Căn cước (VBHN 189)	Văn bản hợp nhất Luật Căn cước, gồm sửa đổi năm 2025 và 2026; căn cứ cho yêu cầu ở Việt Nam	3
 #G2	Nền tảng lượng tử và lưới	2-nen-tang-luong-tu-va-luoi
-shor1997polynomial	Shor	Thuật toán lượng tử thời gian đa thức cho phân tích số nguyên và lôgarit rời rạc	nền
+shor1997polynomial	Shor	Thuật toán lượng tử thời gian đa thức cho phân tích số nguyên và logarit rời rạc	nền
 gentry2008trapdoors	Gentry và cộng sự	Hàm lấy mẫu được tiền ảnh từ cửa sập trên lưới, chữ ký băm và ký, mã hóa dựa trên định danh	3
 regev2009lattices	Regev	Bài toán LWE và phép quy lượng tử từ các bài toán lưới trong trường hợp xấu nhất	nền
 lyubashevsky2012lattice	Lyubashevsky	Chữ ký lưới không cần cửa sập, dùng lấy mẫu loại bỏ; nền của Fiat--Shamir có loại bỏ	1
 micciancio2012trapdoors	Micciancio, Peikert	Cửa sập lưới dạng gadget, đơn giản và hiệu quả hơn, kèm thuật toán lấy mẫu tiền ảnh	3
-lyubashevsky2013ideal	Lyubashevsky và cộng sự	Bài toán Ring-LWE và phép quy từ các bài toán trên lưới iđêan	nền
+lyubashevsky2013ideal	Lyubashevsky và cộng sự	Bài toán Ring-LWE và phép quy từ các bài toán trên lưới ideal	nền
 albrecht2015concrete	Albrecht và cộng sự	Tổng hợp thuật toán giải LWE, ước lượng độ khó cụ thể và công cụ ước lượng đi kèm	1
 langlois2015worst	Langlois, Stehlé	Định nghĩa Module-SIS, Module-LWE và phép quy từ các bài toán trên lưới môđun	nền
 peikert2016decade	Peikert	Khảo sát mười năm mật mã lưới, trọng tâm là SIS, LWE và các ứng dụng	nền
@@ -46,14 +46,14 @@ dao2023weak	Dao và cộng sự	Khảo sát và tấn công các cài đặt dù
 jackson2024evaluating	Jackson và cộng sự	Phép quy từ Module-LWE về SelfTargetMSIS trong QROM, từ đó có chứng minh mới cho Dilithium	3
 #G4	Chứng minh dựa trên lưới	4-zkp-luoi
 attema2020practical	Attema và cộng sự	Chứng minh quan hệ nhân giữa các giá trị đã cam kết trên lưới	2
-bootle2020nonpcp	Bootle và cộng sự	Lập luận hậu lượng tử có kích thước đa lôgarit không theo hướng PCP, dựa trên Ring-SIS	1
+bootle2020nonpcp	Bootle và cộng sự	Lập luận hậu lượng tử có kích thước đa logarit không theo hướng PCP, dựa trên Ring-SIS	1
 esgin2020practical	Esgin và cộng sự	Chứng minh chính xác nghiệm tam phân của hệ tuyến tính, dùng vành phân rã hoàn toàn	2
 albrecht2022lattice	Albrecht và cộng sự	SNARK lưới kiểm chứng công khai, dựa trên họ giả thiết mới; giả thiết tri thức đi kèm đã bị phá	1
-lyubashevsky2022lnp	Lyubashevsky và cộng sự	LNP22: chứng minh trực tiếp chuẩn $\ell_2$ của nhân chứng, dùng cho phần tuyến tính của ML-DSA	1, 2
+lyubashevsky2022lnp	Lyubashevsky và cộng sự	LNP22: chứng minh trực tiếp chuẩn $\ell_2$ của bằng chứng bí mật, ứng viên cho phần đại số của ML-DSA	1, 2
 nguyen2022thesis	Nguyen (luận án)	Trình bày đầy đủ Lantern và lịch sử các hệ chứng minh lưới có kích thước tuyến tính	1, 2
 beullens2023labrador	Beullens, Seiler	LaBRADOR: chứng minh gọn cho R1CS từ Module-SIS bằng đệ quy; bản gốc không có tính ZK	1, 2
 aardal2024falcon	Aardal và cộng sự	Gộp chữ ký Falcon bằng LaBRADOR, kèm phân tích tri thức cho bản không tương tác	1, 3
-albrecht2024slap	Albrecht và cộng sự	SLAP: cam kết đa thức trên lưới, kích thước đa lôgarit, giả thiết chuẩn trong ROM	1
+albrecht2024slap	Albrecht và cộng sự	SLAP: cam kết đa thức trên lưới, kích thước đa logarit, giả thiết chuẩn trong ROM	1
 boneh2024latticefold	Boneh, Chen	LatticeFold: giao thức gập đầu tiên trên lưới, dựa trên Module-SIS	1
 debris2024quantum	Debris-Alazard và cộng sự	Thuật toán lượng tử lấy mẫu LWE không biết nghiệm, làm mất cơ sở của giả thiết tri thức cho SNARK lưới	1
 lyubashevsky2024lazer	Lyubashevsky và cộng sự	Thư viện LaZer: LNP22 và LaBRADOR bằng C với giao diện Python, có ví dụ chứng chỉ ẩn danh	1, 2, 4
@@ -67,24 +67,24 @@ groth2016size	Groth	SNARK ghép cặp với bằng chứng chỉ gồm ba phần
 ames2017ligero	Ames và cộng sự	Ligero: lập luận ZK dưới tuyến tính từ mã Reed--Solomon xen kẽ, chỉ cần hàm băm	1, 2
 ben2018fast	Ben-Sasson và cộng sự	FRI: kiểm tính gần với mã Reed--Solomon, bên chứng minh tuyến tính	1
 bensasson2018stark	Ben-Sasson và cộng sự	STARK: hệ ZK minh bạch, bên xác minh nhanh hơn hàm mũ so với phép tính	1, 2
-bunz2018bulletproofs	Bünz và cộng sự	Chứng minh khoảng kích thước lôgarit, không cần thiết lập tin cậy; dựa trên lôgarit rời rạc	nền
+bunz2018bulletproofs	Bünz và cộng sự	Chứng minh khoảng kích thước logarit, không cần thiết lập tin cậy; dựa trên logarit rời rạc	nền
 bensasson2019aurora	Ben-Sasson và cộng sự	Aurora: zkSNARK minh bạch cho R1CS và thư viện libiop	1
 gabizon2019plonk	Gabizon và cộng sự	PLONK: SNARK với thiết lập phổ quát, cập nhật được, dùng lập luận hoán vị	nền
 bensasson2020deepfri	Ben-Sasson và cộng sự	DEEP-FRI: lấy mẫu ngoài miền để tăng tính đúng đắn của FRI	1
 bensasson2020proximity	Ben-Sasson và cộng sự	Định lý khoảng hở về độ gần cho mã Reed--Solomon tới bán kính Johnson	1, 3
 gabizon2020plookup	Gabizon, Williamson	Plookup: kiểm giá trị của đa thức đã cam kết nằm trong một bảng	2
 grassi2021poseidon	Grassi và cộng sự	Hàm băm Poseidon có biểu diễn đại số gọn trong hệ chứng minh	2	3
-habock2022logup	Haböck	LogUp: tra bảng bằng đạo hàm lôgarit, giảm số oracle khi nhiều cột tra chung một bảng	2
+habock2022logup	Haböck	LogUp: tra bảng bằng đạo hàm logarit, giảm số oracle khi nhiều cột tra chung một bảng	2
 thaler2022proofs	Thaler (sách)	Giáo trình về chứng minh tương tác, IOP, SNARK và tính không tiết lộ tri thức	nền
 diamond2023binius	Diamond, Posen	Binius: SNARK trên tháp trường nhị phân, có biểu diễn Keccak hiệu quả	1, 2
 golovnev2023brakedown	Golovnev và cộng sự	Brakedown: SNARK có bên chứng minh tuyến tính, không phụ thuộc trường	1
 setty2023ccs	Setty và cộng sự	CCS: hệ ràng buộc tổng quát hóa R1CS, Plonkish và AIR	2
 ernstberger2024zkbench	Ernstberger và cộng sự	zk-Bench: khung đo và ước lượng hiệu năng cho thư viện số học và công cụ SNARK	1
-setty2024lasso	Setty và cộng sự	Lasso: tra bảng rất lớn có cấu trúc mà không cần cam kết bảng	2
+setty2024lasso	Setty và cộng sự	Lasso: tra bảng lớn có cấu trúc mà không cần cam kết bảng	2
 zeilberger2024basefold	Zeilberger và cộng sự	BaseFold: cam kết đa thức nhiều biến từ mã gập được, dùng trên mọi trường đủ lớn	1
 arnon2025whir	Arnon và cộng sự	WHIR: kiểm tính gần cho mã Reed--Solomon có ràng buộc, ít truy vấn, xác minh nhanh	1
 crites2025proximity	Crites, Stewart	Bác các giả thuyết về khoảng hở độ gần tới dung lượng dùng trong FRI, DEEP-FRI và WHIR	1, 3
-feneuil2025smallwood	Feneuil, Rivain	SmallWood: cam kết đa thức và lập luận ZK cho nhân chứng nhỏ, có áp dụng cho bài toán lưới	1, 2
+feneuil2025smallwood	Feneuil, Rivain	SmallWood: cam kết đa thức và lập luận ZK cho bằng chứng bí mật nhỏ, có áp dụng cho bài toán lưới	1, 2
 krachun2026failure	Krachun và cộng sự	Phản ví dụ đơn giản cho khoảng hở độ gần gần dung lượng, trên nhóm con nhân của trường nguyên tố	1, 3
 #G6	MPC-in-the-head và VOLE-in-the-head	6-mpc-vole-in-the-head
 giacomelli2016zkboo	Giacomelli và cộng sự	ZKBoo: hiện thực MPC-in-the-head cho mạch Boole bằng phân rã ba nhánh	1
@@ -104,7 +104,7 @@ camenisch2002signature	Camenisch, Lysyanskaya	Chữ ký có giao thức cấp tr
 camenisch2002dynamic	Camenisch, Lysyanskaya	Bộ tích lũy động và thu hồi chứng chỉ ẩn danh	3
 brickell2004direct	Brickell và cộng sự	DAA: chứng thực ẩn danh cho mô-đun TPM, có biệt danh và phát hiện khóa đã lộ	3
 camenisch2004signature	Camenisch, Lysyanskaya	Chữ ký và chứng chỉ ẩn danh từ ánh xạ song tuyến dưới giả thiết LRSW	3
-camenisch2009accumulator	Camenisch và cộng sự	Bộ tích lũy từ ánh xạ song tuyến, giảm chi phí cập nhật nhân chứng khi thu hồi	3
+camenisch2009accumulator	Camenisch và cộng sự	Bộ tích lũy từ ánh xạ song tuyến, giảm chi phí cập nhật bằng chứng bí mật khi thu hồi	3
 libert2016signature	Libert và cộng sự	Chữ ký lưới có giao thức hiệu quả và chữ ký nhóm động đầu tiên trên lưới	3
 davidson2018privacy	Davidson và cộng sự	Privacy Pass: thẻ ẩn danh dùng một lần để vượt thử thách trên mạng	3
 chen2019framework	Chen và cộng sự	Khung DAA dựa trên lưới, chứng minh trong mô hình khả hợp phổ quát	3

@@ -1,0 +1,13 @@
+2 Nền tảng lượng tử và lưới: [3, 6, 2, 1, 0, 0, 0, 0] tổng 12, mức 1: 1, mức 2: 11
+3 Fiat--Shamir và QROM: [4, 2, 6, 1, 5, 1, 0, 0] tổng 19, mức 1: 11, mức 2: 8
+4 Chứng minh dựa trên lưới: [0, 0, 3, 3, 1, 7, 1, 0] tổng 15, mức 1: 6, mức 2: 9
+5 Hệ dựa trên hàm băm và SNARK: [1, 3, 7, 2, 4, 3, 3, 2] tổng 25, mức 1: 8, mức 2: 17
+6 MPC-in-the-head, VOLE-in-the-head: [0, 2, 2, 1, 2, 1, 0, 3] tổng 11, mức 1: 8, mức 2: 3
+7 Chứng chỉ ẩn danh, định danh: [6, 1, 3, 0, 7, 5, 4, 9] tổng 35, mức 1: 20, mức 2: 15
+8 Cài đặt, đo, kênh kề: [0, 1, 0, 1, 0, 0, 0, 0] tổng 2, mức 1: 1, mức 2: 1
+Tổng theo kỳ [(0, 2011), (2012, 2017), (2018, 2020), (2021, 2022), (2023, 2023), (2024, 2024), (2025, 2025), (2026, 2026)]: [14, 15, 23, 9, 19, 17, 8, 14]
+Mức 1 theo kỳ: [1, 3, 7, 5, 12, 9, 4, 14]
+Số liệu: {'tong': 119, 'motmuc': 55, 'haimuc': 64, 'theodem': 48, 'bosung': 7, 'tuhaiba': 58, 'haisau': 14, 'muc': 148, 'ngoai': 29, 'nhombay': 35, 'nhombaymot': 20, 'baysau': 9}
+Mức 1 bổ sung theo tiêu chí hai: ducas2018dilithium (1), liu2019revisiting (7), kiltz2018concrete (4), jeudy2023lattice (7), lai2023commit (5), chen2024cosnizk (3), becker2022neon (5)
+Tỉ lệ từ 2023: 48.7%
+Tỉ lệ mức 1 từ 2023: 70.9%

@@ -1,0 +1,220 @@
+Số công trình: 119; có bản txt: 119
+
+Công trình | nhóm | mức | số bài trong kho nhắc tới | trong đó năm 2026
+fiat1986prove | 3 | 2 | 35 | 2
+bensasson2016interactive | 5 | 2 | 32 | 3
+ames2017ligero | 5 | 1 | 29 | 3
+bensasson2018stark | 5 | 1 | 28 | 3
+bensasson2019aurora | 5 | 2 | 25 | 2
+lyubashevsky2012lattice | 2 | 2 | 24 | 1
+ben2018fast | 5 | 2 | 21 | 2
+bunz2018bulletproofs | 5 | 2 | 21 | 0
+langlois2015worst | 2 | 2 | 21 | 1
+goldwasser1989knowledge | 3 | 2 | 20 | 1
+regev2009lattices | 2 | 2 | 20 | 1
+micciancio2012trapdoors | 2 | 2 | 17 | 2
+groth2016size | 5 | 2 | 16 | 1
+lyubashevsky2022lnp | 4 | 1 | 16 | 2
+bootle2023blns | 7 | 1 | 15 | 7
+camenisch2002signature | 7 | 2 | 15 | 4
+kate2010constant | 5 | 2 | 15 | 1
+bellare1993random | 3 | 2 | 14 | 0
+brickell2004direct | 7 | 2 | 13 | 4
+ducas2018dilithium | 2 | 1 | 13 | 1
+esgin2020practical | 4 | 2 | 13 | 1
+gabizon2019plonk | 5 | 2 | 13 | 0
+lyubashevsky2013ideal | 2 | 2 | 12 | 1
+albrecht2015concrete | 2 | 2 | 11 | 3
+attema2020practical | 4 | 2 | 11 | 0
+camenisch2004signature | 7 | 2 | 11 | 3
+chase2017picnic | 6 | 1 | 11 | 1
+kiltz2018concrete | 3 | 1 | 11 | 0
+argo2024practical | 7 | 1 | 10 | 7
+bensasson2020deepfri | 5 | 2 | 10 | 2
+bensasson2020proximity | 5 | 1 | 10 | 1
+beullens2023labrador | 4 | 1 | 10 | 3
+boneh2011random | 3 | 1 | 10 | 0
+camenisch2001efficient | 7 | 2 | 10 | 3
+giacomelli2016zkboo | 6 | 1 | 10 | 0
+albrecht2022lattice | 4 | 2 | 9 | 0
+bootle2020nonpcp | 4 | 2 | 9 | 0
+camenisch2002dynamic | 7 | 2 | 9 | 1
+jeudy2023lattice | 7 | 1 | 9 | 3
+katz2018improved | 6 | 2 | 9 | 1
+golovnev2023brakedown | 5 | 2 | 8 | 2
+lyubashevsky2024lazer | 4 | 1 | 8 | 5
+thaler2022proofs | 5 | 1 | 8 | 0
+chiesa2019succinct | 3 | 1 | 7 | 0
+frigo2024ecdsa | 7 | 1 | 7 | 6
+gabizon2020plookup | 5 | 2 | 7 | 2
+setty2023ccs | 5 | 2 | 7 | 0
+unruh2012quantum | 3 | 2 | 7 | 0
+unruh2017postquantum | 3 | 2 | 7 | 0
+don2019fiatshamir | 3 | 1 | 6 | 0
+libert2016signature | 7 | 2 | 6 | 0
+don2020measure | 3 | 1 | 5 | 0
+lai2023commit | 7 | 1 | 5 | 1
+libert2023zero | 7 | 2 | 5 | 0
+liu2019revisiting | 3 | 1 | 5 | 0
+aardal2024falcon | 4 | 1 | 4 | 2
+baum2024feedback | 7 | 1 | 4 | 2
+grassi2021poseidon | 5 | 2 | 4 | 2
+habock2022logup | 5 | 2 | 4 | 3
+peikert2016decade | 2 | 2 | 4 | 0
+shor1997polynomial | 2 | 2 | 4 | 0
+zeilberger2024basefold | 5 | 2 | 4 | 1
+arnon2025whir | 5 | 1 | 3 | 2
+baum2023faest | 6 | 1 | 3 | 2
+camenisch2009accumulator | 7 | 2 | 3 | 0
+chen2019framework | 7 | 2 | 3 | 0
+nguyen2024greyhound | 4 | 1 | 3 | 0
+policharla2023zkdilithium | 7 | 1 | 3 | 3
+rosenberg2023zkcreds | 7 | 1 | 3 | 1
+setty2024lasso | 5 | 2 | 3 | 0
+tessaro2023bbs | 7 | 2 | 3 | 1
+albrecht2024slap | 4 | 2 | 2 | 0
+baum2023sok | 6 | 2 | 2 | 1
+baum2026edabite | 6 | 1 | 2 | 2
+boneh2025latticefoldplus | 4 | 2 | 2 | 1
+canetti2019fiat | 3 | 2 | 2 | 0
+davidson2018privacy | 7 | 2 | 2 | 0
+diamond2023binius | 5 | 2 | 2 | 1
+escudero2020edabits | 6 | 2 | 2 | 1
+feneuil2025smallwood | 5 | 1 | 2 | 2
+mosca2018cybersecurity | 2 | 2 | 2 | 0
+sonnino2019coconut | 7 | 2 | 2 | 0
+yang2021quicksilver | 6 | 1 | 2 | 0
+abouhaidar2026nowhere | 7 | 1 | 1 | 1
+baldimtsi2024zklogin | 7 | 2 | 1 | 1
+barbosa2023fixing | 3 | 1 | 1 | 0
+block2023fiat | 3 | 2 | 1 | 0
+boneh2024latticefold | 4 | 2 | 1 | 0
+chen2024cosnizk | 7 | 1 | 1 | 1
+crites2025proximity | 5 | 1 | 1 | 1
+dao2023weak | 3 | 1 | 1 | 0
+debris2024quantum | 4 | 2 | 1 | 0
+feneuil2025capss | 6 | 1 | 1 | 1
+friedrichs2026devicebound | 7 | 1 | 1 | 1
+nguyen2022thesis | 4 | 1 | 1 | 0
+zhang2024loquat | 6 | 1 | 1 | 1
+aguilar2023sdith | 3 | 1 | 0 | 0
+attema2022fiat | 3 | 2 | 0 | 0
+baum2026mayo | 6 | 1 | 0 | 0
+becker2022neon | 8 | 1 | 0 | 0
+don2022online | 3 | 1 | 0 | 0
+dragone2026rerandomize | 7 | 1 | 0 | 0
+ernstberger2024zkbench | 5 | 2 | 0 | 0
+feneuil2026mldsa | 7 | 1 | 0 | 0
+gentry2008trapdoors | 2 | 2 | 0 | 0
+gidney2021factor | 2 | 2 | 0 | 0
+jackson2024evaluating | 3 | 1 | 0 | 0
+jeudy2025epid | 7 | 1 | 0 | 0
+kaviani2026vega | 7 | 1 | 0 | 0
+kemmoe2026accumulator | 7 | 1 | 0 | 0
+krachun2026failure | 5 | 1 | 0 | 0
+margaria2025implementation | 7 | 1 | 0 | 0
+nguyen2025tight | 7 | 1 | 0 | 0
+reparaz2017dudect | 8 | 2 | 0 | 0
+sharp2026enriching | 7 | 1 | 0 | 0
+slamanig2025privacy | 7 | 2 | 0 | 0
+slides-latticefold-chen | 4 | 2 | 0 | 0
+slides-lehmann-privcrypt | 7 | 1 | 0 | 0
+slides-longfellow-rwc2025 | 7 | 2 | 0 | 0
+
+Danh sách bài nhắc tới
+fiat1986prove: aardal2024falcon, aguilar2023sdith, albrecht2022lattice, ames2017ligero, baum2023sok, ben2018fast, bensasson2016interactive, bensasson2018stark, block2023fiat, bootle2023blns, brickell2004direct, canetti2019fiat, chiesa2019succinct, don2019fiatshamir, feneuil2026mldsa, gentry2008trapdoors, golovnev2023brakedown, katz2018improved, kaviani2026vega, kemmoe2026accumulator, kiltz2018concrete, lai2023commit, libert2016signature, liu2019revisiting, lyubashevsky2012lattice, lyubashevsky2022lnp, nguyen2022thesis, nguyen2024greyhound, peikert2016decade, setty2023ccs, setty2024lasso, tessaro2023bbs, thaler2022proofs, unruh2017postquantum, zhang2024loquat
+bensasson2016interactive: albrecht2024slap, ames2017ligero, arnon2025whir, attema2020practical, attema2022fiat, baum2023faest, ben2018fast, bensasson2018stark, bensasson2019aurora, bensasson2020deepfri, bensasson2020proximity, block2023fiat, boneh2024latticefold, boneh2025latticefoldplus, bunz2018bulletproofs, canetti2019fiat, chiesa2019succinct, crites2025proximity, dao2023weak, debris2024quantum, diamond2023binius, feneuil2025smallwood, golovnev2023brakedown, habock2022logup, krachun2026failure, lyubashevsky2022lnp, nguyen2024greyhound, setty2024lasso, sharp2026enriching, thaler2022proofs, zeilberger2024basefold, zhang2024loquat
+ames2017ligero: albrecht2024slap, arnon2025whir, attema2022fiat, baum2023faest, bensasson2018stark, bensasson2019aurora, bensasson2020deepfri, bensasson2020proximity, beullens2023labrador, boneh2024latticefold, boneh2025latticefoldplus, bootle2020nonpcp, bunz2018bulletproofs, chiesa2019succinct, diamond2023binius, esgin2020practical, feneuil2025smallwood, frigo2024ecdsa, golovnev2023brakedown, katz2018improved, krachun2026failure, lyubashevsky2024lazer, nguyen2022thesis, nguyen2024greyhound, sharp2026enriching, thaler2022proofs, yang2021quicksilver, zeilberger2024basefold, zhang2024loquat
+bensasson2018stark: albrecht2024slap, ames2017ligero, arnon2025whir, baldimtsi2024zklogin, ben2018fast, bensasson2019aurora, bensasson2020deepfri, bensasson2020proximity, block2023fiat, boneh2024latticefold, boneh2025latticefoldplus, bootle2020nonpcp, bunz2018bulletproofs, chiesa2019succinct, diamond2023binius, ernstberger2024zkbench, feneuil2025capss, feneuil2025smallwood, frigo2024ecdsa, golovnev2023brakedown, grassi2021poseidon, habock2022logup, setty2023ccs, sharp2026enriching, thaler2022proofs, yang2021quicksilver, zeilberger2024basefold, zhang2024loquat
+bensasson2019aurora: albrecht2024slap, ames2017ligero, arnon2025whir, attema2020practical, attema2022fiat, bensasson2020deepfri, bensasson2020proximity, beullens2023labrador, block2023fiat, boneh2024latticefold, boneh2025latticefoldplus, bootle2020nonpcp, chiesa2019succinct, esgin2020practical, feneuil2025capss, feneuil2025smallwood, gabizon2019plonk, golovnev2023brakedown, lyubashevsky2022lnp, nguyen2022thesis, setty2023ccs, thaler2022proofs, yang2021quicksilver, zeilberger2024basefold, zhang2024loquat
+lyubashevsky2012lattice: aardal2024falcon, albrecht2022lattice, argo2024practical, attema2020practical, barbosa2023fixing, bootle2020nonpcp, bootle2023blns, chase2017picnic, chen2019framework, don2019fiatshamir, ducas2018dilithium, esgin2020practical, jackson2024evaluating, jeudy2023lattice, kemmoe2026accumulator, kiltz2018concrete, lai2023commit, libert2023zero, liu2019revisiting, lyubashevsky2013ideal, lyubashevsky2022lnp, nguyen2022thesis, nguyen2025tight, peikert2016decade
+ben2018fast: albrecht2024slap, ames2017ligero, arnon2025whir, attema2020practical, bensasson2018stark, bensasson2019aurora, bensasson2020deepfri, bensasson2020proximity, block2023fiat, boneh2024latticefold, boneh2025latticefoldplus, crites2025proximity, diamond2023binius, feneuil2025smallwood, golovnev2023brakedown, krachun2026failure, nguyen2024greyhound, setty2024lasso, thaler2022proofs, zeilberger2024basefold, zhang2024loquat
+bunz2018bulletproofs: aardal2024falcon, albrecht2024slap, ames2017ligero, arnon2025whir, attema2020practical, attema2022fiat, bensasson2019aurora, beullens2023labrador, block2023fiat, boneh2024latticefold, boneh2025latticefoldplus, bootle2020nonpcp, dao2023weak, don2020measure, golovnev2023brakedown, nguyen2022thesis, rosenberg2023zkcreds, setty2024lasso, sonnino2019coconut, thaler2022proofs, yang2021quicksilver
+langlois2015worst: aardal2024falcon, albrecht2022lattice, albrecht2024slap, argo2024practical, attema2020practical, boneh2024latticefold, boneh2025latticefoldplus, bootle2023blns, debris2024quantum, esgin2020practical, jackson2024evaluating, jeudy2025epid, kemmoe2026accumulator, kiltz2018concrete, lai2023commit, lyubashevsky2013ideal, lyubashevsky2022lnp, margaria2025implementation, nguyen2022thesis, nguyen2024greyhound, peikert2016decade
+goldwasser1989knowledge: ames2017ligero, argo2024practical, arnon2025whir, baum2023faest, baum2023sok, bensasson2016interactive, bensasson2018stark, bensasson2019aurora, block2023fiat, chase2017picnic, chiesa2019succinct, ernstberger2024zkbench, feneuil2026mldsa, katz2018improved, libert2016signature, nguyen2022thesis, slamanig2025privacy, thaler2022proofs, unruh2012quantum, zhang2024loquat
+regev2009lattices: albrecht2015concrete, albrecht2022lattice, bootle2023blns, canetti2019fiat, debris2024quantum, gentry2008trapdoors, jackson2024evaluating, jeudy2023lattice, kiltz2018concrete, langlois2015worst, libert2016signature, libert2023zero, liu2019revisiting, lyubashevsky2012lattice, lyubashevsky2013ideal, lyubashevsky2022lnp, micciancio2012trapdoors, nguyen2022thesis, nguyen2025tight, peikert2016decade
+micciancio2012trapdoors: aardal2024falcon, albrecht2022lattice, albrecht2024slap, argo2024practical, bootle2023blns, jeudy2023lattice, jeudy2025epid, kemmoe2026accumulator, lai2023commit, langlois2015worst, libert2016signature, lyubashevsky2012lattice, lyubashevsky2013ideal, lyubashevsky2022lnp, nguyen2022thesis, nguyen2025tight, peikert2016decade
+groth2016size: albrecht2022lattice, baldimtsi2024zklogin, bensasson2018stark, bensasson2019aurora, bootle2020nonpcp, bunz2018bulletproofs, dao2023weak, ernstberger2024zkbench, gabizon2019plonk, golovnev2023brakedown, grassi2021poseidon, katz2018improved, kaviani2026vega, rosenberg2023zkcreds, setty2023ccs, thaler2022proofs
+lyubashevsky2022lnp: aardal2024falcon, albrecht2024slap, argo2024practical, barbosa2023fixing, beullens2023labrador, boneh2024latticefold, boneh2025latticefoldplus, bootle2023blns, chen2024cosnizk, feneuil2025smallwood, jeudy2023lattice, jeudy2025epid, kemmoe2026accumulator, lai2023commit, nguyen2022thesis, nguyen2024greyhound
+bootle2023blns: albrecht2024slap, argo2024practical, baum2024feedback, baum2026edabite, chen2024cosnizk, dragone2026rerandomize, feneuil2025capss, feneuil2026mldsa, jeudy2025epid, kemmoe2026accumulator, lai2023commit, lyubashevsky2024lazer, nguyen2025tight, sharp2026enriching, slamanig2025privacy
+camenisch2002signature: abouhaidar2026nowhere, bootle2023blns, brickell2004direct, camenisch2004signature, camenisch2009accumulator, feneuil2026mldsa, jeudy2023lattice, kemmoe2026accumulator, lai2023commit, libert2016signature, nguyen2025tight, rosenberg2023zkcreds, sharp2026enriching, slamanig2025privacy, tessaro2023bbs
+kate2010constant: albrecht2022lattice, albrecht2024slap, arnon2025whir, block2023fiat, diamond2023binius, gabizon2019plonk, gabizon2020plookup, golovnev2023brakedown, kaviani2026vega, nguyen2024greyhound, setty2023ccs, setty2024lasso, thaler2022proofs, zeilberger2024basefold, zhang2024loquat
+bellare1993random: bensasson2016interactive, bensasson2018stark, boneh2011random, bunz2018bulletproofs, chiesa2019succinct, don2019fiatshamir, gentry2008trapdoors, kiltz2018concrete, libert2016signature, liu2019revisiting, lyubashevsky2022lnp, peikert2016decade, thaler2022proofs, unruh2017postquantum
+brickell2004direct: argo2024practical, baum2024feedback, camenisch2009accumulator, chen2019framework, chen2024cosnizk, dragone2026rerandomize, friedrichs2026devicebound, jeudy2023lattice, jeudy2025epid, nguyen2025tight, slamanig2025privacy, tessaro2023bbs, unruh2017postquantum
+ducas2018dilithium: barbosa2023fixing, bootle2020nonpcp, bootle2023blns, chen2024cosnizk, don2022online, esgin2020practical, kiltz2018concrete, liu2019revisiting, lyubashevsky2022lnp, lyubashevsky2024lazer, nguyen2022thesis, nguyen2025tight, zhang2024loquat
+esgin2020practical: attema2020practical, beullens2023labrador, boneh2024latticefold, boneh2025latticefoldplus, bootle2020nonpcp, bootle2023blns, feneuil2025smallwood, jeudy2023lattice, lai2023commit, lyubashevsky2022lnp, nguyen2022thesis, nguyen2024greyhound, yang2021quicksilver
+gabizon2019plonk: arnon2025whir, baldimtsi2024zklogin, block2023fiat, diamond2023binius, ernstberger2024zkbench, gabizon2020plookup, golovnev2023brakedown, habock2022logup, nguyen2024greyhound, setty2023ccs, setty2024lasso, thaler2022proofs, zeilberger2024basefold
+lyubashevsky2013ideal: attema2020practical, bootle2020nonpcp, debris2024quantum, esgin2020practical, jeudy2025epid, kiltz2018concrete, langlois2015worst, libert2016signature, lyubashevsky2012lattice, lyubashevsky2022lnp, micciancio2012trapdoors, peikert2016decade
+albrecht2015concrete: abouhaidar2026nowhere, argo2024practical, boneh2024latticefold, boneh2025latticefoldplus, chen2024cosnizk, dragone2026rerandomize, esgin2020practical, jeudy2023lattice, jeudy2025epid, lyubashevsky2022lnp, nguyen2022thesis
+attema2020practical: aardal2024falcon, beullens2023labrador, boneh2024latticefold, boneh2025latticefoldplus, bootle2020nonpcp, bootle2023blns, esgin2020practical, lai2023commit, lyubashevsky2022lnp, nguyen2022thesis, nguyen2024greyhound
+camenisch2004signature: abouhaidar2026nowhere, argo2024practical, baum2024feedback, camenisch2009accumulator, feneuil2026mldsa, jeudy2023lattice, lai2023commit, libert2016signature, sharp2026enriching, slamanig2025privacy, tessaro2023bbs
+chase2017picnic: ames2017ligero, baum2023faest, chiesa2019succinct, don2019fiatshamir, don2022online, feneuil2025capss, golovnev2023brakedown, katz2018improved, thaler2022proofs, yang2021quicksilver, zhang2024loquat
+kiltz2018concrete: aguilar2023sdith, barbosa2023fixing, bootle2020nonpcp, chiesa2019succinct, don2019fiatshamir, don2020measure, don2022online, ducas2018dilithium, jackson2024evaluating, liu2019revisiting, unruh2017postquantum
+argo2024practical: abouhaidar2026nowhere, baum2026edabite, baum2026mayo, dragone2026rerandomize, feneuil2025capss, jeudy2025epid, kemmoe2026accumulator, lyubashevsky2024lazer, nguyen2025tight, slamanig2025privacy
+bensasson2020deepfri: ames2017ligero, arnon2025whir, bensasson2020proximity, block2023fiat, crites2025proximity, diamond2023binius, feneuil2025smallwood, krachun2026failure, thaler2022proofs, zeilberger2024basefold
+bensasson2020proximity: ames2017ligero, arnon2025whir, block2023fiat, crites2025proximity, diamond2023binius, golovnev2023brakedown, krachun2026failure, thaler2022proofs, zeilberger2024basefold, zhang2024loquat
+beullens2023labrador: aardal2024falcon, albrecht2024slap, boneh2024latticefold, boneh2025latticefoldplus, bootle2023blns, feneuil2025smallwood, jeudy2025epid, kemmoe2026accumulator, nguyen2024greyhound, nguyen2025tight
+boneh2011random: aardal2024falcon, aguilar2023sdith, chiesa2019succinct, don2019fiatshamir, don2022online, jackson2024evaluating, kiltz2018concrete, liu2019revisiting, nguyen2022thesis, unruh2017postquantum
+camenisch2001efficient: bootle2023blns, feneuil2025capss, feneuil2026mldsa, frigo2024ecdsa, jeudy2023lattice, lai2023commit, libert2016signature, sharp2026enriching, slamanig2025privacy, unruh2017postquantum
+giacomelli2016zkboo: ames2017ligero, baum2023faest, baum2023sok, bensasson2018stark, don2019fiatshamir, golovnev2023brakedown, grassi2021poseidon, katz2018improved, thaler2022proofs, yang2021quicksilver
+albrecht2022lattice: aardal2024falcon, albrecht2024slap, beullens2023labrador, boneh2024latticefold, boneh2025latticefoldplus, bootle2023blns, debris2024quantum, margaria2025implementation, nguyen2024greyhound
+bootle2020nonpcp: albrecht2024slap, attema2022fiat, beullens2023labrador, boneh2024latticefold, boneh2025latticefoldplus, golovnev2023brakedown, nguyen2022thesis, nguyen2024greyhound, thaler2022proofs
+camenisch2002dynamic: bootle2023blns, brickell2004direct, camenisch2009accumulator, jeudy2025epid, kate2010constant, kemmoe2026accumulator, libert2016signature, libert2023zero, margaria2025implementation
+jeudy2023lattice: argo2024practical, baum2024feedback, bootle2023blns, feneuil2026mldsa, jeudy2025epid, kemmoe2026accumulator, lai2023commit, margaria2025implementation, nguyen2025tight
+katz2018improved: ames2017ligero, attema2020practical, baum2023faest, chiesa2019succinct, feneuil2025smallwood, libert2023zero, thaler2022proofs, yang2021quicksilver, zhang2024loquat
+golovnev2023brakedown: arnon2025whir, boneh2024latticefold, boneh2025latticefoldplus, diamond2023binius, feneuil2025capss, feneuil2025smallwood, frigo2024ecdsa, nguyen2024greyhound
+lyubashevsky2024lazer: baum2026edabite, feneuil2025capss, jeudy2025epid, kemmoe2026accumulator, margaria2025implementation, nguyen2025tight, sharp2026enriching, slamanig2025privacy
+thaler2022proofs: ames2017ligero, block2023fiat, diamond2023binius, frigo2024ecdsa, golovnev2023brakedown, setty2023ccs, setty2024lasso, slamanig2025privacy
+chiesa2019succinct: albrecht2024slap, attema2022fiat, baum2023faest, bensasson2020proximity, block2023fiat, don2022online, thaler2022proofs
+frigo2024ecdsa: abouhaidar2026nowhere, baum2026edabite, dragone2026rerandomize, feneuil2026mldsa, kaviani2026vega, sharp2026enriching, slamanig2025privacy
+gabizon2020plookup: block2023fiat, habock2022logup, kaviani2026vega, setty2023ccs, setty2024lasso, sharp2026enriching, thaler2022proofs
+setty2023ccs: arnon2025whir, boneh2024latticefold, boneh2025latticefoldplus, diamond2023binius, ernstberger2024zkbench, setty2024lasso, zeilberger2024basefold
+unruh2012quantum: chase2017picnic, don2019fiatshamir, don2020measure, don2022online, jackson2024evaluating, liu2019revisiting, unruh2017postquantum
+unruh2017postquantum: attema2022fiat, chiesa2019succinct, don2019fiatshamir, don2020measure, katz2018improved, kiltz2018concrete, liu2019revisiting
+don2019fiatshamir: attema2022fiat, bootle2020nonpcp, chiesa2019succinct, don2020measure, don2022online, liu2019revisiting
+libert2016signature: argo2024practical, jeudy2023lattice, kemmoe2026accumulator, lai2023commit, libert2023zero, unruh2017postquantum
+don2020measure: bootle2020nonpcp, don2019fiatshamir, don2022online, jackson2024evaluating, nguyen2022thesis
+lai2023commit: argo2024practical, baum2024feedback, bootle2023blns, kemmoe2026accumulator, nguyen2025tight
+libert2023zero: katz2018improved, kemmoe2026accumulator, libert2016signature, lyubashevsky2022lnp, nguyen2022thesis
+liu2019revisiting: bootle2020nonpcp, chiesa2019succinct, don2019fiatshamir, don2022online, jackson2024evaluating
+aardal2024falcon: feneuil2025capss, kemmoe2026accumulator, lyubashevsky2024lazer, sharp2026enriching
+baum2024feedback: abouhaidar2026nowhere, feneuil2026mldsa, kemmoe2026accumulator, slamanig2025privacy
+grassi2021poseidon: diamond2023binius, feneuil2025capss, sharp2026enriching, zhang2024loquat
+habock2022logup: baldimtsi2024zklogin, feneuil2026mldsa, kaviani2026vega, sharp2026enriching
+peikert2016decade: canetti2019fiat, chase2017picnic, jackson2024evaluating, libert2016signature
+shor1997polynomial: becker2022neon, boneh2011random, peikert2016decade, zhang2024loquat
+zeilberger2024basefold: arnon2025whir, boneh2024latticefold, boneh2025latticefoldplus, feneuil2025smallwood
+arnon2025whir: feneuil2025capss, krachun2026failure, zeilberger2024basefold
+baum2023faest: boneh2024latticefold, feneuil2025capss, feneuil2025smallwood
+camenisch2009accumulator: bootle2023blns, kemmoe2026accumulator, libert2023zero
+chen2019framework: argo2024practical, chen2024cosnizk, jeudy2023lattice
+nguyen2024greyhound: arnon2025whir, boneh2024latticefold, boneh2025latticefoldplus
+policharla2023zkdilithium: baum2026edabite, feneuil2026mldsa, sharp2026enriching
+rosenberg2023zkcreds: frigo2024ecdsa, kaviani2026vega, slamanig2025privacy
+setty2024lasso: boneh2024latticefold, diamond2023binius, nguyen2024greyhound
+tessaro2023bbs: abouhaidar2026nowhere, baum2024feedback, slamanig2025privacy
+albrecht2024slap: debris2024quantum, nguyen2024greyhound
+baum2023sok: baum2026edabite, diamond2023binius
+baum2026edabite: feneuil2026mldsa, sharp2026enriching
+boneh2025latticefoldplus: boneh2024latticefold, kaviani2026vega
+canetti2019fiat: chiesa2019succinct, frigo2024ecdsa
+davidson2018privacy: rosenberg2023zkcreds, slamanig2025privacy
+diamond2023binius: frigo2024ecdsa, sharp2026enriching
+escudero2020edabits: baum2023sok, baum2026edabite
+feneuil2025smallwood: feneuil2025capss, feneuil2026mldsa
+mosca2018cybersecurity: aguilar2023sdith, gidney2021factor
+sonnino2019coconut: slamanig2025privacy, tessaro2023bbs
+yang2021quicksilver: baum2023faest, baum2023sok
+abouhaidar2026nowhere: sharp2026enriching
+baldimtsi2024zklogin: kaviani2026vega
+barbosa2023fixing: jackson2024evaluating
+block2023fiat: zeilberger2024basefold
+boneh2024latticefold: boneh2025latticefoldplus
+chen2024cosnizk: nguyen2025tight
+crites2025proximity: krachun2026failure
+dao2023weak: block2023fiat
+debris2024quantum: nguyen2024greyhound
+feneuil2025capss: feneuil2025smallwood
+friedrichs2026devicebound: slides-lehmann-privcrypt
+nguyen2022thesis: aardal2024falcon
+zhang2024loquat: feneuil2025capss

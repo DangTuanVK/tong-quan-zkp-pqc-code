@@ -61,7 +61,7 @@ bad = Fr(2**23-q, 2**23)
 def fail_A(B): return sum(comb(B, i)*bad**i*(1-bad)**(B-i) for i in range(B-255, B+1))
 print('ExpandA mot da thuc', {B: round(lg(fail_A(B)), 1) for B in (256, 260, 280, 298)}, 'byte 298 ung vien', 298*3)
 
-print('\n== D. Phân rã nhân chứng của PR49 (bit)')
+print('\n== D. Phân rã bằng chứng bí mật của PR49 (bit)')
 W49 = dict(bam_mu=8256, bam_ctilde=62144, bam_sib=8000, sib=2829, hint=2048, dem_hint=295, khoang_z=19456, khoang_f=18432, bien=2048, dem=4, phuong_trinh=38752)
 S = sum(W49.values()); print('tong', S)
 grp = {'bam': 8256+62144+8000, 'SampleInBall': 2829, 'hint': 2048+295, 'khoang va bien': 19456+18432+2048, 'phuong trinh va dem': 38752+4}

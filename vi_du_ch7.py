@@ -79,3 +79,5 @@ print("   ROM 2^-114: Q ~ 2^114; QROM 2^-236: Q ~ 2^118; tham so ROM truoc doi t
 print("   Barbosa Hinh 8, chenh ROM -> QROM (bit):", 206-58, 257-113, 847-360, 1260-538)
 print("   Bai tap 1b: 8 cam ket, Grover 1 va 2 truy van:", [round(sin((2*k+1)*asin(1/sqrt(8)))**2, 4) for k in (1, 2)])
 print("   ROM tong quat Q^mu, dich 2^-64: mu=2,3,4 ->", [64*m+64 for m in (2, 3, 4)])
+print("\n11. Dieu kien 2 gamma eta n (m+k) < q/32 cua Jackson (tr. 4) voi ML-DSA-44, lay can duoi eta = 1")
+v = 2 * 350209 * 1 * 256 * 9; print("   ve trai =", v, " floor(q/32) =", 8380417 // 32, " thoa:", v < 8380417 // 32)

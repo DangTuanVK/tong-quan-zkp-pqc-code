@@ -17,7 +17,7 @@ MDOC_F2, MDOC_FQ, MDOC_CONS, MDOC_TOT = 78.2, 121.2, 0.3, 199.7
 MDOC_PERM = 140                  # tr. 40
 MDOC_T, MDOC_V = 15.5, 13.6      # s, tr. 40
 BIEN_KB, BIEN_MS = 0.3738, 2.319 # chi phí biên SmallWood+ (Bảng tab:ch10-bien, vi_du_ch10)
-QROM = (2.28, 2.66)              # hệ số QROM đo trên GordieHowe (vi_du_ch11, phần C)
+QROM = (2.57, 2.66)              # hệ số QROM đo trên GordieHowe ở ML-DSA-44 (vi_du_ch11, phần C)
 TB = (1.9, 2.8)                  # tỉ số thiết bị/máy tính (vi_du_ch11, phần D)
 TB_PI4 = 5.04
 

@@ -94,8 +94,10 @@ fs = []
 for k, (a, b) in pairs.items():
     fs.append(b / a)
     print(f"   {k:32s} {a:7.1f} -> {b:7.1f}  hệ số {b/a:.2f}")
-lo, hi = min(fs), max(fs)
-print(f"   Khoảng hệ số: {lo:.2f} đến {hi:.2f}")
+print(f"   Khoảng hệ số của mọi cặp: {min(fs):.2f} đến {max(fs):.2f}")
+fs44 = sorted(fs[:2])  # hai cặp ML-DSA-44 do Sharp và cộng sự tự đo
+lo, hi = fs44
+print(f"   Khoảng dùng trong sách (ML-DSA-44, Sharp tr. 28-29): {lo:.2f} đến {hi:.2f}")
 for name, v in (("SmallWood+ PoP 86,5 KB", 86.5), ("SmallWood+ mdoc 199,7 KB", 199.7),
                 ("vole-mole 29,6 KB", 29.6)):
     print(f"   Nếu {name} chịu cùng hệ số: {v*lo:.0f} đến {v*hi:.0f} KB (giả định, chưa có cơ sở)")

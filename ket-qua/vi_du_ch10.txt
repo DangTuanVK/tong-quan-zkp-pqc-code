@@ -24,7 +24,7 @@ SampleInBall 65 {72: -23.3, 80: -37.6, 100: -78.0, 128: -140.3, 148: -186.5, 178
 SampleInBall 87 {72: -3.4, 80: -10.8, 100: -38.5, 128: -87.7, 148: -126.1, 178: -186.1, 213: -258.1, 264: -364.6} ky vong so ung vien 68.2
 ExpandA mot da thuc {256: -2.2, 260: -17.2, 280: -132.4, 298: -256.9} byte 298 ung vien 894
 
-== D. Phân rã nhân chứng của PR49 (bit)
+== D. Phân rã bằng chứng bí mật của PR49 (bit)
 tong 162264
 bam: 78400 bit = 48.3%
 SampleInBall: 2829 bit = 1.7%

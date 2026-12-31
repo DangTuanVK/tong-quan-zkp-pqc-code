@@ -74,3 +74,6 @@
    Barbosa Hinh 8, chenh ROM -> QROM (bit): 148 144 487 722
    Bai tap 1b: 8 cam ket, Grover 1 va 2 truy van: [0.7812, 0.9453]
    ROM tong quat Q^mu, dich 2^-64: mu=2,3,4 -> [192, 256, 320]
+
+11. Dieu kien 2 gamma eta n (m+k) < q/32 cua Jackson (tr. 4) voi ML-DSA-44, lay can duoi eta = 1
+   ve trai = 1613763072  floor(q/32) = 261888  thoa: False

@@ -12,8 +12,8 @@ A. VÍ DỤ XUYÊN SUỐT: NGÂN SÁCH KÍCH THƯỚC CỦA B4 SO VỚI SMALLWOO
       Ngân sách Fq để nhỏ hơn 100 KB : 15.1 KB (giảm 87.5%)
       Thời gian phần F2 thêm: 39 ms (chi phí biên đo riêng mạch Keccak)
    Che giấu bên cấp bằng ExpandA trong mạch (+106 hoán vị): F2 thêm 39.6 KB
-   Áp hệ số QROM (2.28, 2.66) cho 199,7 KB: 455 đến 531 KB (giả định)
-   Áp hệ số QROM cho riêng F2 ≈ 83.8 KB: 191 đến 223 KB
+   Áp hệ số QROM (2.57, 2.66) cho 199,7 KB: 513 đến 531 KB (giả định)
+   Áp hệ số QROM cho riêng F2 ≈ 83.8 KB: 215 đến 223 KB
 
 B. B6: MỨC TĂNG TỐC CẦN CÓ ĐỂ ĐẠT NGƯỠNG TRÊN ĐIỆN THOẠI
    Ngưỡng 3 s trên điện thoại, tỉ số 1.9: cần ≤ 1.58 s trên Core Ultra 7 255H, tăng tốc 9.8 lần so với 15,5 s

@@ -94,7 +94,7 @@ h("8. Kích thước FAEST v2, công thức đặc tả tr. 14 (bit)")
 
 
 def faest(ell, lam, tau, B, T, nl):
-    parts = [("hiệu chỉnh VOLE và nhân chứng", tau*ell), ("mặt nạ bậc 3", tau*2*lam), ("kiểm nhất quán", tau*(lam+B)),
+    parts = [("hiệu chỉnh VOLE và bằng chứng bí mật", tau*ell), ("mặt nạ bậc 3", tau*2*lam), ("kiểm nhất quán", tau*(lam+B)),
              ("mở cây", T*lam), ("cam kết lá", nl*lam*tau), ("phần còn lại", lam+128+32)]
     return parts
 
@@ -110,7 +110,7 @@ for name, ar, ref in (("FAEST-128s", (1280, 128, 11, 16, 102, 3), 4506),
         for n, x in pr:
             print("   %-32s %6.0f byte %5.1f%%" % (n, x/8, 100*x/tot))
 
-h("9. Phần Keccak trong VOLEitH: byte nhân chứng/hoán vị x tau")
+h("9. Phần Keccak trong VOLEitH: byte bằng chứng bí mật/hoán vị x tau")
 cases = [("ML-DSA-44, khóa lộ (cố định)", 10), ("ML-DSA-44, khóa ẩn (cố định)", 116),
          ("SLH-DSA-SHAKE-128s, trung bình", 2154), ("SLH-DSA-SHAKE-128s, cố định", 3959)]
 for nm, n in cases:
@@ -165,7 +165,7 @@ print("FAEST v1 128s 5559... v2 4506: tỉ số", 4506/5559, "EM", 3906/5559)
 print("SmallWood/VOLEitH 2^12 cổng, 64 bit:", 364.5/56.2, 364.5/40.8, "256 bit:", 1450.7/134.7, 1450.7/86.6)
 print("edaBitE/Mystique 512 cặp:", 679.8/68.2)
 print("edaBitE 1011.9 so PR49 29.563:", 1011.9/29.563, " SmallWood 86.5:", 1011.9/86.5)
-print("PR49: nhân chứng 162264 bit =", 162264/8, "byte; Keccak 62144+8256+8000 =", (62144+8256+8000)/162264)
+print("PR49: bằng chứng bí mật 162264 bit =", 162264/8, "byte; Keccak 62144+8256+8000 =", (62144+8256+8000)/162264)
 print("cam kết từng bit thay cho PRG, tau=16:", 162264*16/8/1e3, "KB")
 print("RainHash 448*11 =", 448*11/1e3, "KB; Keccak 800*11 =", 800*11/1e3)
 print("Loquat/CAPSS Anemoi-3:", 57e3/9504, 148825/24671, "; so SPHINCS+s", 458920/24671)

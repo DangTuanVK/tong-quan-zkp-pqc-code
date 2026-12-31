@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Sinh các bảng của Phụ lục A và B từ code/du-lieu/*.tsv, references.bib và các lệnh trích dẫn trong 12 chương.
+"""Sinh các bảng của Phụ lục A và B từ code/du-lieu/*.tsv, references.bib và các lệnh trích dẫn trong 12 thư mục chapters/ch1 đến ch12.
+Chương tổng quan chi tiết (chapters/tq) trích mọi tài liệu nghiên cứu nên không tính vào cột chương của Phụ lục B.
 
 Kiểm trước khi ghi: mọi mục của references.bib có đúng một dòng; mọi khóa, nhãn, khoảng trang hợp lệ.
 Kết quả đếm ghi vào code/ket-qua/phu_luc.txt.

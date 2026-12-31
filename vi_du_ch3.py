@@ -13,7 +13,7 @@ p('SỐ MINH HỌA CHƯƠNG 3 (tự tính)')
 P, Q, g, w = 23, 11, 2, 7
 assert pow(g, Q, P) == 1 and g != 1
 h = pow(g, w, P)
-p('\n1. SCHNORR: p = 23, g = 2 có cấp 11, nhân chứng w = 7, h = g^w =', h)
+p('\n1. SCHNORR: p = 23, g = 2 có cấp 11, bằng chứng bí mật w = 7, h = g^w =', h)
 p('  lũy thừa của g:', [pow(g, i, P) for i in range(Q)])
 r = 4; a = pow(g, r, P)
 z = {}

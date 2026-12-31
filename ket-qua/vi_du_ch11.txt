@@ -39,10 +39,11 @@ C. K5: GIÁ QROM ĐÃ ĐO (chỉ GordieHowe) VÀ PHÉP THỬ ÁP SANG HỆ KHÁC
    GH mô phỏng ML-DSA-87 (KiB)        250.8 ->   604.4  hệ số 2.41
    GH PoP theo Feneuil (KB)           218.6 ->   562.4  hệ số 2.57
    GH mdoc theo Feneuil (KB)          458.3 ->  1043.3  hệ số 2.28
-   Khoảng hệ số: 2.28 đến 2.66
-   Nếu SmallWood+ PoP 86,5 KB chịu cùng hệ số: 197 đến 230 KB (giả định, chưa có cơ sở)
-   Nếu SmallWood+ mdoc 199,7 KB chịu cùng hệ số: 455 đến 531 KB (giả định, chưa có cơ sở)
-   Nếu vole-mole 29,6 KB chịu cùng hệ số: 67 đến 79 KB (giả định, chưa có cơ sở)
+   Khoảng hệ số của mọi cặp: 2.28 đến 2.66
+   Khoảng dùng trong sách (ML-DSA-44, Sharp tr. 28-29): 2.57 đến 2.66
+   Nếu SmallWood+ PoP 86,5 KB chịu cùng hệ số: 222 đến 230 KB (giả định, chưa có cơ sở)
+   Nếu SmallWood+ mdoc 199,7 KB chịu cùng hệ số: 513 đến 531 KB (giả định, chưa có cơ sở)
+   Nếu vole-mole 29,6 KB chịu cùng hệ số: 76 đến 79 KB (giả định, chưa có cơ sở)
 
 D. K6: TỈ SỐ THỜI GIAN GIỮA THIẾT BỊ YẾU VÀ MÁY TÍNH, CÙNG CHƯƠNG TRÌNH
    Longfellow mdoc ECDSA: Pixel 9 / amd64 (tr. 39)       1.77

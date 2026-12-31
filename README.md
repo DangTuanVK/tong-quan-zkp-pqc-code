@@ -10,6 +10,11 @@ tính từ thư mục gốc của kho này.
 ```
 dem_keccak.py       đếm hoán vị Keccak-f[1600] và phép nhân khi xác minh ML-DSA (FIPS 204), SLH-DSA (FIPS 205)
 vi_du_chNN.py       số minh họa và số tự tính của Chương NN
+vi_du_ch8.py        Chương 8: ví dụ BBS nhóm cấp 11, gắn thiết bị (rho = 5), bộ tích lũy n = 1081,
+                    cây Merkle 13 và 15 hoán vị, số khối SHA-256 và SHAKE256; in KHỚP khi trùng số trong sách
+tq_thong_ke.py      thống kê kho tài liệu cho Chương 11, sinh bảng và các số đếm
+tq_dan_cheo.py      đếm trích dẫn nội bộ kho theo tên bài (cần bản văn bản của kho, không kèm ở đây)
+tq_ma_tran.py       ma trận công trình và tiêu chí của Chương 11, hệ số quy đổi thời gian giữa các máy
 phu_luc.py          sinh bảng của Phụ lục A và B từ du-lieu/*.tsv, references.bib và các chương
 du-lieu/            bảng tra tài liệu, lộ trình đọc, danh sách công cụ (TSV)
 ket-qua/            đầu ra của từng script, đúng như in trong sách

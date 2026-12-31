@@ -1,0 +1,41 @@
+A. MA TRẬN: 33 công trình
+   hậu lượng tử: + 30, (+) 1, - 2
+   ZK: + 28, (+) 2, - 3
+   chữ ký chuẩn: + 6, (+) 4, - 23
+   mã nguồn: + 15, (+) 7, - 11
+   thời gian: + 23, (+) 0, - 10
+   bộ nhớ: + 4, (+) 0, - 29
+   điện thoại: + 3, (+) 0, - 30
+   mô hình: ROM 26, QROM 2, - 5
+   giao hlt & zk & ck: 4: edaBitE 2026, SmallWood+ và mdoc 2026, Nowhere Man 2026, GordieHowe 2026
+   giao hlt & zk & ck & tg: 4: edaBitE 2026, SmallWood+ và mdoc 2026, Nowhere Man 2026, GordieHowe 2026
+   giao hlt & zk & ck & mh: 1: GordieHowe 2026
+   giao hlt & zk & ck & dt: 1: Nowhere Man 2026
+   giao hlt & zk & ck & bn: 0: 
+   giao hlt & zk & ck & ma: 0: 
+   giao hlt & zk & bn: 2: LaZer 2024, QuickSilver 2021
+
+B. HỆ SỐ GIỮA HAI MÁY, TỪ CÁC HỆ ĐƯỢC ĐO Ở CẢ HAI (thời gian trên i7-11850H chia thời gian trên máy kia, ms)
+   GordieHowe tạo, EPYC (Feneuil tr. 4): 45/62.0 = 0.73
+   GordieHowe xác minh, EPYC (Feneuil tr. 4): 21/31.9 = 0.66
+   edaBitE tạo, EPYC (Feneuil tr. 4): 1378/1761.0 = 0.78
+   edaBitE xác minh, EPYC (Feneuil tr. 4): 747/897.9 = 0.83
+   edaBitE tạo, M3 Pro (edaBitE tr. 27): 1378/815.29 = 1.69
+   edaBitE xác minh, M3 Pro (edaBitE tr. 27): 747/504.04 = 1.48
+   Nowhere Man nguyên khối tạo, M4 (Nowhere Man tr. 13): 1012/485 = 2.09
+   Nowhere Man nguyên khối xác minh, M4 (Nowhere Man tr. 13): 610/289 = 2.11
+   EPYC sang i7: 0.66 đến 0.83
+   GordieHowe trực tiếp ROM, tạo 93,1 ms trên EPYC -> i7 khoảng 68 đến 73 ms
+   Khoảng rộng 0,5 đến 0,8 của Dragone tr. 15: 47 đến 74 ms
+   GordieHowe mô phỏng QROM, tạo 141,7 ms trên EPYC -> 103 đến 111 ms
+
+C. CHUỖI QUY ĐỔI KÍCH THƯỚC
+   213,6 KiB = 218.7 KB; SmallWood+ 86,5 KB = 84.5 KiB; tỉ số 2.53; nếu quên đổi đơn vị 2.47
+   GordieHowe QROM / ROM: 2.57; rML-DSA 103,6 KiB = 106.1 KB
+   mdoc: GordieHowe 458,3 KB, SmallWood+ 199,7 KB, tỉ số 2.29; thời gian tạo 473,7 và 15472 ms, tỉ số 32.7
+   sở hữu: thời gian tạo 62,0 và 2125 ms, tỉ số 34.3
+
+D. NGƯỠNG KẾT LUẬN KHI KHÁC MÁY VÀ KHÔNG CÓ HỆ CHUNG
+   hệ số máy lớn nhất đã gặp: 1.69, 2.16, 2.09, 1.52; lớn nhất 2.16
+   GordieHowe (EPYC) so với SmallWood+ (Core Ultra 7): 2125/59,1 = 36 lần, vượt ngưỡng 3 lần
+   edaBitE (M3 Pro) so với SmallWood+: 2125/815,29 = 2.61 lần, dưới ngưỡng 3 lần

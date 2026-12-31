@@ -1,0 +1,52 @@
+1. VÍ DỤ BBS TRÊN NHÓM CẤP 11 (ch8/nen-tang.tex, Ví dụ ex:ch8-bbs)
+  2 có cấp 11 mod 23: tính được 1, sách ghi 1 -> KHỚP
+  g1 = 2^8: tính được 3, sách ghi 3 -> KHỚP
+  h1 = 2^9: tính được 6, sách ghi 6 -> KHỚP
+  h2 = 2^10: tính được 12, sách ghi 12 -> KHỚP
+  pk_D = h0^7: tính được 13, sách ghi 13 -> KHỚP
+  C = g1 pk_D h1^m1 h2^m2: tính được 3, sách ghi 3 -> KHỚP
+  số mũ 8+7+9+50 mod 11: tính được 8, sách ghi 8 -> KHỚP
+  (x+e)^-1 mod 11: tính được 8, sách ghi 8 -> KHỚP
+  A = C^(1/(x+e)): tính được 6, sách ghi 6 -> KHỚP
+  A^(x+e) = C: tính được 3, sách ghi 3 -> KHỚP
+  r=2: Ā = A^r: tính được 13, sách ghi 13 -> KHỚP
+  r=2: B̄ = (C·A^-e)^r: tính được 12, sách ghi 12 -> KHỚP
+  r=2: Ā^x = B̄: tính được 12, sách ghi 12 -> KHỚP
+  r=5: Ā = A^r: tính được 2, sách ghi 2 -> KHỚP
+  r=5: B̄ = (C·A^-e)^r: tính được 8, sách ghi 8 -> KHỚP
+  r=5: Ā^x = B̄: tính được 8, sách ghi 8 -> KHỚP
+
+2. GẮN THIẾT BỊ (ch8/hien-trang.tex, tiếp Ví dụ ex:ch8-bbs)
+  pk̄ = 13·2^5 mod 23: tính được 2, sách ghi 2 -> KHỚP
+  13·2^5 (chưa rút gọn): tính được 416, sách ghi 416 -> KHỚP
+  R = 2^ω: tính được 16, sách ghi 16 -> KHỚP
+  s = ω + c·sk_D mod 11: tính được 3, sách ghi 3 -> KHỚP
+  phép kiểm 2^s = R·pk_D^c: tính được 8, sách ghi 8 -> KHỚP
+  Ghi chú: phép kiểm trên dùng pk_D; khi trình diện với pk̄ = pk_D·h0^ρ, khóa bí mật tương ứng là sk_D + ρ.
+  2^(ω + c(sk_D+ρ)) = R·pk̄^c: tính được 13, sách ghi 13 -> KHỚP
+
+3. BỘ TÍCH LŨY RSA n = 1081 (ch8/hien-trang.tex)
+  n = 23·47: tính được 1081, sách ghi 1081 -> KHỚP
+  cấp của 4 mod 1081: tính được 253, sách ghi 253 -> KHỚP
+  V = 4^105: tính được 807, sách ghi 807 -> KHỚP
+  W = 4^21 (số 5): tính được 144, sách ghi 144 -> KHỚP
+  W^5 = V: tính được 807, sách ghi 807 -> KHỚP
+  7^-1 mod 253: tính được 217, sách ghi 217 -> KHỚP
+  V' = 807^217: tính được 739, sách ghi 739 -> KHỚP
+  V' = 4^15: tính được 739, sách ghi 739 -> KHỚP
+  3·5 − 2·7: tính được 1, sách ghi 1 -> KHỚP
+  W' = 144^-2 · 739^3: tính được 64, sách ghi 64 -> KHỚP
+  W'^5 = V': tính được 739, sách ghi 739 -> KHỚP
+
+4. THU HỒI BẰNG CÂY MERKLE SHAKE256 (2^20 mục)
+  số lá (256 bit trạng thái mỗi lá): tính được 4096, sách ghi 4096 -> KHỚP
+  hoán vị = 1 (lá) + độ sâu: tính được 13, sách ghi 13 -> KHỚP
+  số cặp liền kề khi 1% bị thu hồi: tính được 10486, sách ghi 10486 -> KHỚP
+  độ sâu cây cặp: tính được 14, sách ghi 14 -> KHỚP
+  hoán vị = 1 + độ sâu: tính được 15, sách ghi 15 -> KHỚP
+  Giả định của sách: băm hai nút 32 byte (64 byte < rate 136 byte của SHAKE256) tốn đúng một hoán vị.
+
+5. BĂM MSO 2231 BYTE
+  số khối SHA-256 (đệm 1 byte 0x80 + 8 byte độ dài): tính được 35, sách ghi 35 -> KHỚP
+  hoán vị SHAKE256 hấp thụ tr||M' (rate 136): tính được 17, sách ghi 17 -> KHỚP
+  (2297 byte, đệm tới bội của 136; không tính lượt vắt 64 byte đầu ra vì nằm trong khối cuối)

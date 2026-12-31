@@ -1,6 +1,6 @@
 SỐ MINH HỌA CHƯƠNG 3 (tự tính)
 
-1. SCHNORR: p = 23, g = 2 có cấp 11, nhân chứng w = 7, h = g^w = 13
+1. SCHNORR: p = 23, g = 2 có cấp 11, bằng chứng bí mật w = 7, h = g^w = 13
   lũy thừa của g: [1, 2, 4, 8, 16, 9, 18, 13, 3, 6, 12]
   r = 4, a = 16, e = 3: h^e = 12, z = 3, g^z = 8, a*h^e = 8
   r = 4, a = 16, e = 5: h^e = 4, z = 6, g^z = 18, a*h^e = 18
